@@ -95,8 +95,18 @@ def api_start():
             return jsonify({"ok": False, "error": "auto_pause_after 必须是整数块号"}), 400
     else:
         auto_pause = None
+    pft_raw = body.get("pause_after_first_table", False)
+    if isinstance(pft_raw, str):
+        pause_first_table = pft_raw.strip().lower() in ("1", "true", "yes", "on")
+    else:
+        pause_first_table = bool(pft_raw)
     try:
-        status = engine.start(shift, interval_ms=interval, auto_pause_after=auto_pause)
+        status = engine.start(
+            shift,
+            interval_ms=interval,
+            auto_pause_after=auto_pause,
+            pause_after_first_table=pause_first_table,
+        )
     except MigrationError as exc:
         return jsonify({"ok": False, "error": str(exc)}), 409
     except Exception as exc:  # noqa: BLE001

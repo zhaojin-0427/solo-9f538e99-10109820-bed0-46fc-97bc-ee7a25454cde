@@ -135,6 +135,8 @@ code {
 .seg-old { background: var(--part-old); color: #3d2700; }
 .seg-tail { background: var(--tail); color: #33415c; }
 .seg-new { background: var(--part-new); }
+.seg-free { background: #e8edf5; color: #6b7890; }
+.seg-p3 { background: #8b5cf6; }
 .seg-freed {
   background: repeating-linear-gradient(45deg, var(--freed), var(--freed) 6px, #6ee7b7 6px, #6ee7b7 12px);
   color: #064e3b;
@@ -153,6 +155,25 @@ code {
 }
 .layout-preview b { color: var(--brand-2); }
 .layout-preview .freed-num { color: var(--ok); font-weight: 700; }
+.gpt-note { margin-top: 10px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+/* ---------------- GPT panels */
+.gpt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.gpt-panel { background: #f7f9fd; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; min-width: 0; }
+.gpt-panel h3 { margin: 0 0 8px; font-size: 13.5px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.gpt-kv { font-size: 12.5px; margin: 3px 0; }
+.gpt-kv .k { color: var(--muted); margin-right: 6px; }
+.gpt-kv .v { font-family: var(--mono); font-size: 11.5px; color: var(--ink); word-break: break-all; }
+.gpt-entries { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 4px; }
+.gpt-entries th, .gpt-entries td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); }
+.gpt-entries th { color: var(--muted); font-weight: 600; }
+.gpt-entries td { font-family: var(--mono); font-size: 11.5px; }
+.gpt-entries tr.target td { background: #f0faf4; font-weight: 700; }
+.gpt-criterion { margin-top: 10px; padding: 8px 12px; border-radius: 8px; font-size: 12.5px; }
+.gpt-criterion.ok { background: var(--ok-bg); color: #15803d; border: 1px solid #b7e4c7; font-weight: 600; }
+.gpt-criterion.pending { background: #f7f9fd; color: var(--muted); border: 1px dashed var(--line); }
+.check-field { flex-direction: row; align-items: center; gap: 8px; margin-bottom: 12px; font-weight: 600; }
+.check-field input { width: 16px; height: 16px; accent-color: var(--brand); }
 
 /* ---------------- inputs / buttons */
 .param-row { display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; margin-top: 6px; }
@@ -301,4 +322,5 @@ code {
   .topbar { padding: 12px 16px; }
   .kill-banner { margin: 12px 16px 0; }
   #shift-range { width: 180px; }
+  .gpt-grid { grid-template-columns: 1fr; }
 }

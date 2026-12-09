@@ -12,7 +12,7 @@
       <div class="brand-mark">⇄</div>
       <div>
         <h1>虚拟盘分区右移迁移演练</h1>
-        <p class="subtitle">64 MiB raw 样盘 · 待迁分区 8 MiB 起 / 长 32 MiB · 4 KiB 块试读 · 写前日志续搬</p>
+        <p class="subtitle">64 MiB raw 样盘（主/备 GPT）· 待迁分区 #2 于 8 MiB 起 / 长 32 MiB · 4 KiB 块试读 · 写前日志续搬</p>
       </div>
     </div>
     <div class="top-status">
@@ -46,6 +46,11 @@
         <div id="bar-after" class="disk-bar"></div>
         <div id="labels-after" class="bar-labels"></div>
       </div>
+      <div class="gpt-note">
+        分区表：保护性 MBR（LBA 0）＋ 主 GPT（头 LBA 1，表项 LBA 2–33）＋ 备份 GPT（表项 LBA 131039–131070，头 LBA 131071）。
+        分区：#1 <code>front-expand</code>（LBA 34–16383）、#2 <code>payload32</code>（待迁，LBA 16384–81919，32 MiB）、
+        #3 <code>tail-anchor</code>（LBA 122880–126975）。迁移只改 #2 的起/止 LBA，编号、唯一 GUID、长度与其余表项保持原值。
+      </div>
 
       <div class="param-row">
         <label class="field">
@@ -73,6 +78,10 @@
           <input id="autopause-input" type="number" min="1" max="8192" step="1" placeholder="如 1700" />
         </label>
       </div>
+      <label class="field check-field">
+        <input id="pause-table-input" type="checkbox" />
+        <span>首份 GPT（主表）更新后自动暂停 —— 演练“只有一份表已更新”时强停/重启补齐</span>
+      </label>
       <div class="btn-row">
         <button id="btn-start" class="btn btn-primary">▶ 开始迁移</button>
         <button id="btn-pause" class="btn btn-warn" disabled>⏸ 暂停</button>
@@ -117,9 +126,23 @@
       </div>
     </section>
 
+    <!-- GPT 分区表 -->
+    <section class="card span-2" id="gpt-card">
+      <div class="card-head">
+        <h2>④ GPT 分区表（主/备 · 每秒从盘上重新解析）</h2>
+        <span class="hint">完成判据：两份表都能被分区工具独立识别，且分区 #2 都指向新址</span>
+      </div>
+      <div class="gpt-grid">
+        <div class="gpt-panel" id="gpt-primary"><div class="read-placeholder">解析中…</div></div>
+        <div class="gpt-panel" id="gpt-backup"><div class="read-placeholder">解析中…</div></div>
+      </div>
+      <div id="gpt-entries-wrap"></div>
+      <div id="gpt-criterion" class="gpt-criterion pending">完成判据检查中…</div>
+    </section>
+
     <!-- 计量 -->
     <section class="card">
-      <div class="card-head"><h2>④ 持久盘占用与写入计量</h2></div>
+      <div class="card-head"><h2>⑤ 持久盘占用与写入计量</h2></div>
       <div class="metric-grid">
         <div class="metric">
           <div class="metric-label">镜像外占用 · 当前</div>
@@ -162,8 +185,8 @@
     <!-- 完成结果 -->
     <section class="card span-2 result-card hidden" id="result-card">
       <div class="card-head">
-        <h2>⑤ 迁移完成核验</h2>
-        <span class="badge badge-done">✓ 逐字节相同</span>
+        <h2>⑥ 迁移完成核验</h2>
+        <span class="badge badge-done">✓ 逐字节相同 · 双表指向新址</span>
       </div>
       <div id="result-body"></div>
     </section>
@@ -171,7 +194,7 @@
     <!-- 事件日志 -->
     <section class="card span-2">
       <div class="card-head">
-        <h2>⑥ 演练事件日志</h2>
+        <h2>⑦ 演练事件日志</h2>
         <span class="hint">每 1 秒自动刷新</span>
       </div>
       <ul id="event-log" class="event-log"></ul>
@@ -181,7 +204,8 @@
   <footer class="footer">
     <p>
       强停与续搬演练：暂停后可直接 <code>docker compose kill</code>（或页面“强停服务”），
-      再 <code>docker compose up -d</code>；启动时回放 <code>wal.log</code>，跳过已 COMMIT 块、重放在飞块，从原卷降序续搬。
+      再 <code>docker compose up -d</code>；启动时回放 <code>wal.log</code>，跳过已 COMMIT 块、重放在飞块，
+      并补齐未完成的 GPT 表（正文已搬完时新增正文写入为零），从原卷续搬至双表均指向新址。
     </p>
     <p class="muted">本页为教学演练：样盘与所有状态均在 Docker 卷 <code>./data</code>（容器内 <code>/data</code>），删除该目录或点“重置样盘环境”即可重来。</p>
   </footer>
