@@ -1,0 +1,356 @@
+{
+  "bootstrapping": false,
+  "constants": {
+    "block_size": 4096,
+    "disk_size_bytes": 67108864,
+    "disk_size_mib": 64,
+    "external_limit_bytes": 37748736,
+    "external_limit_mib": 36,
+    "max_shift_mib": 8,
+    "min_shift_mib": 1,
+    "part_blocks": 8192,
+    "part_end_mib": 40,
+    "part_len_bytes": 33554432,
+    "part_len_mib": 32,
+    "part_start_bytes": 8388608,
+    "part_start_mib": 8
+  },
+  "error": null,
+  "events": [
+    {
+      "level": "success",
+      "msg": "逐字节校验通过：新址 [11 MiB, 43 MiB) 与原分区 SHA-256 一致；前面腾出 [8 MiB, 11 MiB) 共 3 MiB",
+      "seq": 42,
+      "time": "21:57:07"
+    },
+    {
+      "level": "info",
+      "msg": "进度 8192/8192 块（当前块号 0，降序）",
+      "seq": 41,
+      "time": "21:57:06"
+    },
+    {
+      "level": "info",
+      "msg": "进度 7936/8192 块（当前块号 256，降序）",
+      "seq": 40,
+      "time": "21:57:06"
+    },
+    {
+      "level": "info",
+      "msg": "进度 7680/8192 块（当前块号 512，降序）",
+      "seq": 39,
+      "time": "21:57:05"
+    },
+    {
+      "level": "info",
+      "msg": "进度 7424/8192 块（当前块号 768，降序）",
+      "seq": 38,
+      "time": "21:57:05"
+    },
+    {
+      "level": "info",
+      "msg": "进度 7168/8192 块（当前块号 1024，降序）",
+      "seq": 37,
+      "time": "21:57:04"
+    },
+    {
+      "level": "info",
+      "msg": "进度 6912/8192 块（当前块号 1280，降序）",
+      "seq": 36,
+      "time": "21:57:03"
+    },
+    {
+      "level": "info",
+      "msg": "进度 6656/8192 块（当前块号 1536，降序）",
+      "seq": 35,
+      "time": "21:57:03"
+    },
+    {
+      "level": "info",
+      "msg": "进度 6400/8192 块（当前块号 1792，降序）",
+      "seq": 34,
+      "time": "21:57:02"
+    },
+    {
+      "level": "info",
+      "msg": "进度 6144/8192 块（当前块号 2048，降序）",
+      "seq": 33,
+      "time": "21:57:02"
+    },
+    {
+      "level": "info",
+      "msg": "进度 5888/8192 块（当前块号 2304，降序）",
+      "seq": 32,
+      "time": "21:57:01"
+    },
+    {
+      "level": "info",
+      "msg": "进度 5632/8192 块（当前块号 2560，降序）",
+      "seq": 31,
+      "time": "21:57:01"
+    },
+    {
+      "level": "info",
+      "msg": "进度 5376/8192 块（当前块号 2816，降序）",
+      "seq": 30,
+      "time": "21:57:00"
+    },
+    {
+      "level": "info",
+      "msg": "进度 5120/8192 块（当前块号 3072，降序）",
+      "seq": 29,
+      "time": "21:56:59"
+    },
+    {
+      "level": "info",
+      "msg": "进度 4864/8192 块（当前块号 3328，降序）",
+      "seq": 28,
+      "time": "21:56:59"
+    },
+    {
+      "level": "info",
+      "msg": "进度 4608/8192 块（当前块号 3584，降序）",
+      "seq": 27,
+      "time": "21:56:58"
+    },
+    {
+      "level": "info",
+      "msg": "进度 4352/8192 块（当前块号 3840，降序）",
+      "seq": 26,
+      "time": "21:56:58"
+    },
+    {
+      "level": "info",
+      "msg": "进度 4096/8192 块（当前块号 4096，降序）",
+      "seq": 25,
+      "time": "21:56:57"
+    },
+    {
+      "level": "info",
+      "msg": "进度 3840/8192 块（当前块号 4352，降序）",
+      "seq": 24,
+      "time": "21:56:57"
+    },
+    {
+      "level": "info",
+      "msg": "进度 3584/8192 块（当前块号 4608，降序）",
+      "seq": 23,
+      "time": "21:56:56"
+    },
+    {
+      "level": "info",
+      "msg": "进度 3328/8192 块（当前块号 4864，降序）",
+      "seq": 22,
+      "time": "21:56:56"
+    },
+    {
+      "level": "info",
+      "msg": "进度 3072/8192 块（当前块号 5120，降序）",
+      "seq": 21,
+      "time": "21:56:55"
+    },
+    {
+      "level": "info",
+      "msg": "进度 2816/8192 块（当前块号 5376，降序）",
+      "seq": 20,
+      "time": "21:56:54"
+    },
+    {
+      "level": "info",
+      "msg": "进度 2560/8192 块（当前块号 5632，降序）",
+      "seq": 19,
+      "time": "21:56:54"
+    },
+    {
+      "level": "info",
+      "msg": "进度 2304/8192 块（当前块号 5888，降序）",
+      "seq": 18,
+      "time": "21:56:53"
+    },
+    {
+      "level": "info",
+      "msg": "进度 2048/8192 块（当前块号 6144，降序）",
+      "seq": 17,
+      "time": "21:56:53"
+    },
+    {
+      "level": "info",
+      "msg": "进度 1792/8192 块（当前块号 6400，降序）",
+      "seq": 16,
+      "time": "21:56:52"
+    },
+    {
+      "level": "info",
+      "msg": "进度 1536/8192 块（当前块号 6656，降序）",
+      "seq": 15,
+      "time": "21:56:52"
+    },
+    {
+      "level": "info",
+      "msg": "进度 1280/8192 块（当前块号 6912，降序）",
+      "seq": 14,
+      "time": "21:56:51"
+    },
+    {
+      "level": "info",
+      "msg": "进度 1024/8192 块（当前块号 7168，降序）",
+      "seq": 13,
+      "time": "21:56:50"
+    },
+    {
+      "level": "info",
+      "msg": "进度 768/8192 块（当前块号 7424，降序）",
+      "seq": 12,
+      "time": "21:56:50"
+    },
+    {
+      "level": "info",
+      "msg": "进度 512/8192 块（当前块号 7680，降序）",
+      "seq": 11,
+      "time": "21:56:49"
+    },
+    {
+      "level": "info",
+      "msg": "进度 256/8192 块（当前块号 7936，降序）",
+      "seq": 10,
+      "time": "21:56:49"
+    },
+    {
+      "level": "info",
+      "msg": "开始迁移：右移 3 MiB，新起址 11 MiB；按块号降序拷贝 8192 块；节奏 0 ms/块",
+      "seq": 9,
+      "time": "21:56:48"
+    },
+    {
+      "level": "success",
+      "msg": "重置完成，样盘与原分区副本已重建，可以开始新演练",
+      "seq": 8,
+      "time": "21:56:48"
+    },
+    {
+      "level": "info",
+      "msg": "提取原分区副本 original-partition.bin（32 MiB，偏移 8 MiB）…",
+      "seq": 7,
+      "time": "21:56:48"
+    },
+    {
+      "level": "info",
+      "msg": "生成样盘 sample-disk.img（64 MiB）…",
+      "seq": 6,
+      "time": "21:56:44"
+    },
+    {
+      "level": "info",
+      "msg": "重置：停止工作线程并删除样盘/副本/WAL/峰值记录",
+      "seq": 5,
+      "time": "21:56:44"
+    },
+    {
+      "level": "success",
+      "msg": "样盘就绪：待迁分区位于 8 MiB..40 MiB（8192 个 4 KiB 块）",
+      "seq": 4,
+      "time": "21:56:44"
+    },
+    {
+      "level": "info",
+      "msg": "提取原分区副本 original-partition.bin（32 MiB，偏移 8 MiB）…",
+      "seq": 3,
+      "time": "21:56:43"
+    }
+  ],
+  "footprint": {
+    "current_allocated": 34545664,
+    "current_apparent": 34532710,
+    "files": [
+      {
+        "allocated": 0,
+        "name": ".gitkeep",
+        "size": 0
+      },
+      {
+        "allocated": 4096,
+        "name": "footprint.json",
+        "size": 98
+      },
+      {
+        "allocated": 33558528,
+        "name": "original-partition.bin",
+        "size": 33554432
+      },
+      {
+        "allocated": 983040,
+        "name": "wal.log",
+        "size": 978180
+      }
+    ],
+    "limit_bytes": 37748736,
+    "peak_allocated": 34545664,
+    "peak_apparent": 34532710,
+    "within_limit": true
+  },
+  "pid": 2167,
+  "recovery": null,
+  "result": {
+    "block_size": 4096,
+    "finished_at": "2026-12-08T21:57:07+00:00",
+    "freed_bytes": 3145728,
+    "freed_end_bytes": 11534336,
+    "freed_mib": 3,
+    "freed_start_bytes": 8388608,
+    "match": true,
+    "new_range": [
+      11534336,
+      45088768
+    ],
+    "new_sha256": "6aa98f2d8dcfdc05a6b54b36725ad1cf03c6056aae6cd906a6eda16808cb892e",
+    "new_start_bytes": 11534336,
+    "new_start_mib": 11,
+    "old_range": [
+      8388608,
+      41943040
+    ],
+    "old_sha256": "6aa98f2d8dcfdc05a6b54b36725ad1cf03c6056aae6cd906a6eda16808cb892e",
+    "old_start_bytes": 8388608,
+    "old_start_mib": 8,
+    "run_id": "run-1796767008-2167",
+    "shift_mib": 3,
+    "total_blocks": 8192,
+    "write_bytes": 33554432
+  },
+  "run": {
+    "auto_pause_after": null,
+    "committed_blocks": 8192,
+    "current_block": 0,
+    "finished_at": "2026-12-08T21:57:07+00:00",
+    "interval_ms": 0,
+    "new_end_bytes": 45088768,
+    "new_end_mib": 43,
+    "new_start_bytes": 11534336,
+    "new_start_mib": 11,
+    "newly_copied": 8192,
+    "order": "desc",
+    "paused_at": null,
+    "progress": 1.0,
+    "recovered": false,
+    "run_id": "run-1796767008-2167",
+    "shift_blocks": 768,
+    "shift_mib": 3,
+    "started_at": "2026-12-08T21:56:48+00:00",
+    "total_blocks": 8192,
+    "write_bytes_total": 33554432
+  },
+  "sample": {
+    "disk_bytes": 67108864,
+    "disk_exists": true,
+    "part_sha256": "6aa98f2d8dcfdc05a6b54b36725ad1cf03c6056aae6cd906a6eda16808cb892e",
+    "snapshot_bytes": 33554432,
+    "snapshot_exists": true
+  },
+  "server_time": "2026-12-08T21:57:07+00:00",
+  "state": "done",
+  "wal": {
+    "bytes": 979362,
+    "exists": true,
+    "frames": 16386
+  }
+}

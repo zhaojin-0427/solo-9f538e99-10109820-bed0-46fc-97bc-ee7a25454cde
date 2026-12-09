@@ -1,0 +1,1302 @@
+{
+  "block": 8191,
+  "block_size": 4096,
+  "content_b64": null,
+  "crc32": "b9b01e10",
+  "hex_dump": "00000000  47 53 42 44 49 53 4b 31 50 41 52 54 00 00 00 00  |GSBDISK1PART....|\n00000010  ff 1f 00 00 02 00 00 00 ff 1f 00 00 00 00 00 00  |................|\n00000020  47 53 42 2d 4d 4f 56 45 7c 50 41 52 54 7c 30 30  |GSB-MOVE|PART|00|\n00000030  38 31 39 31 7c 34 4b 00 00 00 00 00 00 00 00 00  |8191|4K.........|\n00000040  9c 2e ec 79 7e 97 0a 9d 10 80 27 39 d1 72 a6 d7  |...y~.....'9.r..|\n00000050  22 53 50 82 b0 8e 5d 4c ce 65 f6 6b dc e1 8b 1a  |\"SP...]L.e.k....|\n00000060  75 ea b1 46 70 ca 01 87 25 9b 28 4b 35 94 e2 e8  |u..Fp...%.(K5...|\n00000070  c8 57 01 9a 22 ed 26 03 f6 3f ef c3 fa 48 7d 84  |.W..\".&..?...H}.|\n00000080  f6 e1 00 7d 91 df 11 b5 5e 01 f5 bb 22 75 89 b0  |...}....^...\"u..|\n00000090  7b d7 e4 61 c2 7e 5a 53 49 1a ef c4 2e 39 63 ba  |{..a.~ZSI....9c.|\n000000a0  e4 5e 0c bd 0c 9e 7c f4 27 a8 c0 a9 b8 4c ae 08  |.^....|.'....L..|\n000000b0  f8 ca 77 66 ad 01 8d cb 1d 69 af 73 58 49 10 66  |..wf.....i.sXI.f|\n000000c0  b8 56 cf 6b d0 c8 81 67 b0 ea 22 29 36 d7 55 d5  |.V.k...g..\")6.U.|\n000000d0  77 11 e2 7a e1 13 a1 42 a3 8c 5f 87 e8 2c 8e 78  |w..z...B.._..,.x|\n000000e0  6d 58 89 ff 17 6d 32 bf 46 3a 12 c1 f2 ef 2f 73  |mX...m2.F:..../s|\n000000f0  87 f6 e5 1d 58 03 27 fe a4 c5 4c 6a 32 a3 af 65  |....X.'...Lj2..e|\n00000100  4a 8a bb b1 df 72 93 85 ca 93 70 36 fb 85 f0 65  |J....r....p6...e|\n00000110  2d a0 de e0 9c 1b 7e e0 f0 69 ed f0 f0 06 15 93  |-.....~..i......|\n00000120  bb cc 06 ce 17 2b 49 55 58 66 a1 88 e5 e3 d4 24  |.....+IUXf.....$|\n00000130  4d eb 29 54 10 11 38 e8 04 1a 28 f5 72 94 42 a2  |M.)T..8...(.r.B.|\n00000140  41 cb f1 76 d0 eb 4e 7c fc 3c 45 c2 3c 4e 91 36  |A..v..N|.<E.<N.6|\n00000150  25 31 7b da 07 9e e1 ac 89 6b 9d 93 d7 8e a9 4b  |%1{......k.....K|\n00000160  70 3b f9 03 99 89 84 f3 c2 a7 7d 51 a0 76 0e 4b  |p;........}Q.v.K|\n00000170  18 33 e2 9d ba df ad 23 ef 72 11 de c6 eb 56 41  |.3.....#.r....VA|\n00000180  dd 53 37 e0 d9 92 61 d4 9d f5 95 75 6e 95 fd 1e  |.S7...a....un...|\n00000190  9d 24 bf c4 c0 af 25 78 9f 53 23 f9 13 b6 ac 57  |.$....%x.S#....W|\n000001a0  21 bc 6a d8 87 e0 e8 c9 d5 fd b0 d0 cb de 29 11  |!.j...........).|\n000001b0  38 48 cd d9 11 c5 72 f8 09 bd f8 f1 f2 39 25 81  |8H....r......9%.|\n000001c0  b9 6d 3f ca 58 74 ff 00 cb 17 3b 78 d1 ed 60 23  |.m?.Xt....;x..`#|\n000001d0  24 57 62 cf 8e 30 2c 12 20 88 e3 5a d2 da bf 3a  |$Wb..0,. ..Z...:|\n000001e0  0c 1b f1 6e a5 eb 52 15 23 51 31 65 cf 82 d8 66  |...n..R.#Q1e...f|\n000001f0  c5 09 46 3a 51 9f 43 df 1d cc 44 d7 cf b0 a4 53  |..F:Q.C...D....S|\n00000200  51 63 84 61 41 66 9b ef 2c ca 5e 70 5b 93 ed 4a  |Qc.aAf..,.^p[..J|\n00000210  f4 1b 64 23 06 21 9f 11 ef 04 f1 27 21 49 53 18  |..d#.!.....'!IS.|\n00000220  ae ca a6 5c 05 eb 28 b8 b5 d8 bc 1d 37 1a c5 ad  |...\\..(.....7...|\n00000230  52 34 94 04 c3 b6 62 fa b7 37 a9 cd f0 7f c9 95  |R4....b..7......|\n00000240  7f 1a 8b e6 25 9a 89 3f 0a fc c0 6b 11 73 e7 ed  |....%..?...k.s..|\n00000250  12 8a 61 c9 dd d4 7c e8 04 2e ac 4a 94 cc e8 98  |..a...|....J....|\n00000260  4c a4 aa 4c 1f a2 1f 18 5a 5e 85 27 c5 0f 13 ff  |L..L....Z^.'....|\n00000270  92 9e 46 49 02 66 28 9a de 02 90 46 d1 19 0d b5  |..FI.f(....F....|\n00000280  65 31 8f 1e 88 f8 64 ee a8 ff 40 40 a9 1d 7a 62  |e1....d...@@..zb|\n00000290  6e 67 fd fc 9d fe 11 05 6b 0c ab 1c 30 f3 59 e4  |ng......k...0.Y.|\n000002a0  5f cc 03 b1 a4 41 9c 65 6f 3d e0 f9 f4 f8 1b db  |_....A.eo=......|\n000002b0  87 f9 63 98 9b 2b 7f 50 b7 37 09 73 04 49 3c 2a  |..c..+.P.7.s.I<*|\n000002c0  0b fb 07 0f d0 7d 63 41 e9 8e f0 dd 9a 58 96 79  |.....}cA.....X.y|\n000002d0  d9 64 05 21 f3 dd f3 52 73 01 72 67 38 a4 92 6b  |.d.!...Rs.rg8..k|\n000002e0  c5 07 ae 2f 50 c7 62 94 37 ee 40 de 5b 7a 54 0e  |.../P.b.7.@.[zT.|\n000002f0  29 6d 25 31 1d b6 eb 4b 3a 4e ad 17 ef 29 16 47  |)m%1...K:N...).G|\n00000300  38 5e 7c f8 4d 02 9a 7f f7 0a 54 85 47 26 91 b8  |8^|.M.....T.G&..|\n00000310  77 9b 57 cb 40 4a be d2 c9 60 ac 89 07 e7 b6 85  |w.W.@J...`......|\n00000320  ef b2 8d 4f 14 44 e2 5b c8 99 36 bd 06 e8 c1 75  |...O.D.[..6....u|\n00000330  af 04 ee 8e 2b 1e 9e 6e 96 80 37 38 3a 05 fd fb  |....+..n..78:...|\n00000340  b1 92 90 76 34 71 97 86 51 0f 75 6b c5 47 42 b9  |...v4q..Q.uk.GB.|\n00000350  e5 6d ed b4 cb bc 98 f0 23 33 53 60 12 65 1a 3e  |.m......#3S`.e.>|\n00000360  46 c2 be 34 41 bf 7c 6a f6 d3 56 05 f1 f2 ea 87  |F..4A.|j..V.....|\n00000370  ed a9 3d 1a 18 78 a7 f1 17 1e d4 3d 34 c8 e1 4e  |..=..x.....=4..N|\n00000380  f4 e5 e0 70 2d 67 33 7a 85 61 f7 2e 8d 6e c5 7b  |...p-g3z.a...n.{|\n00000390  08 f7 16 15 98 0a 4d f1 a0 4b e6 bf 48 d2 60 df  |......M..K..H.`.|\n000003a0  9f 6a 04 0e a4 ce c1 f6 38 39 b6 a3 73 d5 a4 13  |.j......89..s...|\n000003b0  66 67 53 d5 fb 7b dc 3d 1c ed 3b a3 ba 37 cd 8b  |fgS..{.=..;..7..|\n000003c0  4a d2 1c e0 c0 7d 3b fa be 3b 6a b9 14 89 41 f2  |J....};..;j...A.|\n000003d0  29 5f 70 72 f5 86 50 7f b7 a9 4c ae a5 e5 c0 1f  |)_pr..P...L.....|\n000003e0  32 c6 94 fb 5c 4b 26 b1 31 89 ce c2 c0 0a d3 02  |2...\\K&.1.......|\n000003f0  f1 73 cf b0 79 e7 c2 7a 9a 0d 8b bc 88 ed fc ef  |.s..y..z........|\n00000400  df b2 d3 9f 58 be af 33 09 2b c2 9d db c8 6f 11  |....X..3.+....o.|\n00000410  e8 cb 5f 64 87 87 9b 78 4c ad 32 05 1a ae 31 b0  |.._d...xL.2...1.|\n00000420  95 d4 83 1d 46 ed ab 3e 2b 9f 65 22 cf 46 13 ac  |....F..>+.e\".F..|\n00000430  7e 27 81 b4 de 95 57 2d 57 e0 40 48 6c c9 df 10  |~'....W-W.@Hl...|\n00000440  91 a1 fd cc 9a b9 2e b9 7f b4 d6 1c 8d d9 b3 9d  |................|\n00000450  38 37 b1 83 5d c4 c6 3c 36 db 34 01 f2 22 7f cb  |87..]..<6.4..\"..|\n00000460  56 10 f8 53 f7 60 57 30 93 de 95 69 ca c7 3e 93  |V..S.`W0...i..>.|\n00000470  2d d9 65 03 b1 a3 ee 23 87 0d 05 f4 bf 1e 20 b3  |-.e....#...... .|\n00000480  2f 19 6d 1e be f8 f0 a1 37 31 90 9f 24 af 6e 02  |/.m.....71..$.n.|\n00000490  a1 ff 4a ce e0 70 8c 8c 30 75 b3 6b 7f c8 52 fd  |..J..p..0u.k..R.|\n000004a0  62 68 65 4b 5d b9 e0 fb 20 67 a9 b5 d2 7c 4a 19  |bheK]... g...|J.|\n000004b0  cf 6e 98 72 9d 98 63 08 18 b4 7c 9a 02 b7 a1 75  |.n.r..c...|....u|\n000004c0  75 1b d8 4e ec 09 9b a8 f7 4a c5 12 9c 4a 83 5c  |u..N.....J...J.\\|\n000004d0  65 0e 3d 82 7a d2 4d 95 de 98 5c a9 9c 6d 46 be  |e.=.z.M...\\..mF.|\n000004e0  ae f5 bf 4a 27 e1 c4 88 56 14 1d 86 4b cb 92 d2  |...J'...V...K...|\n000004f0  9f f1 6a 08 8e ce 52 52 25 3c 6a 04 71 a3 b9 42  |..j...RR%<j.q..B|\n00000500  35 93 16 a7 b2 b2 80 19 05 78 4d 71 e7 46 9b 10  |5........xMq.F..|\n00000510  77 d8 c7 08 6b 15 60 8c 77 85 c2 03 26 3d 5c d5  |w...k.`.w...&=\\.|\n00000520  b7 c1 e7 b6 c3 23 ba b7 72 a4 85 5c 7d 71 e3 28  |.....#..r..\\}q.(|\n00000530  01 8c 9d c8 c0 f1 6e 6a d9 6a 04 67 93 16 4a a4  |......nj.j.g..J.|\n00000540  e1 52 f4 23 8e b9 26 ac ed 7d b2 03 04 41 cf 16  |.R.#..&..}...A..|\n00000550  12 d3 c4 71 b3 8b a9 51 04 9b 58 d6 31 6b 17 df  |...q...Q..X.1k..|\n00000560  9c 50 53 97 38 8e 64 26 7f 79 f3 1d bb 11 5d 99  |.PS.8.d&.y....].|\n00000570  31 c0 73 6e 3e e6 6d cd b6 12 dd 61 17 41 1d 8a  |1.sn>.m....a.A..|\n00000580  92 e6 15 5a 48 5c 11 6a 21 6c f5 d2 22 4f 17 41  |...ZH\\.j!l..\"O.A|\n00000590  07 45 a8 a4 41 dd ef 5e 4b a4 03 37 9f 0a 8b 6d  |.E..A..^K..7...m|\n000005a0  e9 fa a0 e6 6d 93 4f 53 7b c1 62 7f 3f 47 72 c9  |....m.OS{.b.?Gr.|\n000005b0  44 ef db 8a bc 82 61 eb 68 77 b1 34 d5 33 06 94  |D.....a.hw.4.3..|\n000005c0  d6 2a 2a 24 6a 38 19 a8 f4 ec 94 6f 45 a9 bf 16  |.**$j8.....oE...|\n000005d0  20 e1 4b ca 0e e7 77 84 86 2e 1e 75 30 c0 1b d2  | .K...w....u0...|\n000005e0  70 8d 7c cd 88 c3 9f 6d 62 3b 31 df 17 fe a8 58  |p.|....mb;1....X|\n000005f0  8e dc 6c 01 75 c7 cf c3 0d 2d ec 63 7b c8 72 a2  |..l.u....-.c{.r.|\n00000600  d1 28 10 fc 78 c1 c5 c1 ec 3a bb f2 1d eb 3a e8  |.(..x....:....:.|\n00000610  8c 73 43 ba 95 73 eb 24 ba 6f cd 49 13 c9 1a 9d  |.sC..s.$.o.I....|\n00000620  cf 6c fd 9b dd d5 55 06 b0 7e 6f 48 6d 5a 33 6c  |.l....U..~oHmZ3l|\n00000630  af 74 10 1e 1a bf 51 2a 28 d0 bc 53 87 34 9d b6  |.t....Q*(..S.4..|\n00000640  49 61 b5 7e 1d ae 7a aa 30 c9 96 c4 2c cc 57 34  |Ia.~..z.0...,.W4|\n00000650  6a 87 72 89 53 1b cf ee 02 6f 48 16 a7 bf 85 28  |j.r.S....oH....(|\n00000660  18 f1 68 95 02 e4 fd 30 a4 19 f6 10 74 db 2c 5f  |..h....0....t.,_|\n00000670  33 10 f6 e6 69 eb 74 de eb ca 08 bc 17 b2 f4 f5  |3...i.t.........|\n00000680  84 e0 6c 66 df 4e be 0d c2 2b 8d 21 9c 21 e1 29  |..lf.N...+.!.!.)|\n00000690  ab 02 e4 de 35 18 26 61 c4 3e 99 54 d0 50 5b 17  |....5.&a.>.T.P[.|\n000006a0  8c 67 78 e9 3c 5f 2b ab 4d a0 2c a4 fc 74 91 94  |.gx.<_+.M.,..t..|\n000006b0  63 98 17 4e cc bc 0b bf 9b 60 ff 7a 42 bb ea b9  |c..N.....`.zB...|\n000006c0  dc d4 ff 61 0e fd fe db db e6 ec 23 7d 5a b1 6f  |...a.......#}Z.o|\n000006d0  51 2a d5 18 e3 f4 00 36 9e 9b 30 17 5a 71 bd 63  |Q*.....6..0.Zq.c|\n000006e0  0a ce df 9d eb b7 bc 9d 93 ab 06 7e 64 a9 73 07  |...........~d.s.|\n000006f0  6b 1d 39 52 3e 50 4f 67 3b c8 f7 9e 7f 62 60 f1  |k.9R>POg;....b`.|\n00000700  60 74 64 e2 4d 7b 7a fb 77 dd cb 5b 90 c0 37 b9  |`td.M{z.w..[..7.|\n00000710  8b de 90 5e f4 d6 4b 36 8c 49 f5 c1 f0 48 47 17  |...^..K6.I...HG.|\n00000720  00 1f 3f f0 b9 7d 3c c9 42 a2 8e bf 18 a5 5f 9c  |..?..}<.B....._.|\n00000730  dc d4 43 10 10 70 f2 1c 2e f5 9e ea d6 51 29 c1  |..C..p.......Q).|\n00000740  1a 41 2d b6 e9 44 56 42 bb 4b ee c3 0d 89 c0 1f  |.A-..DVB.K......|\n00000750  62 a2 4d e4 34 5c 16 d7 65 7b 78 eb 85 5e c6 b7  |b.M.4\\..e{x..^..|\n00000760  74 60 a4 29 8b b6 f7 ab 8f bd 87 7c bd a7 d6 8e  |t`.).......|....|\n00000770  af 1c dd 80 94 94 6d df 2a f5 2c 42 1d e8 cd 1e  |......m.*.,B....|\n00000780  38 c7 50 a6 35 f6 6e b1 ec 33 41 1b 05 7a e2 d2  |8.P.5.n..3A..z..|\n00000790  55 9d 58 a1 a5 54 c9 00 cd 5a 3f 41 db 6b dd 57  |U.X..T...Z?A.k.W|\n000007a0  b5 10 1d 6c 61 37 cc a1 42 d2 d7 21 06 c2 1f ed  |...la7..B..!....|\n000007b0  3b 87 62 80 2f d3 aa cb 86 23 a0 95 64 04 5e 0e  |;.b./....#..d.^.|\n000007c0  59 3c b1 0d 57 df af 42 06 7a ab b1 e7 df 2f 54  |Y<..W..B.z..../T|\n000007d0  e6 ee d7 36 d6 6b 92 4d 98 c2 e8 b4 07 98 49 c3  |...6.k.M......I.|\n000007e0  6e 58 26 ad d8 35 56 57 e5 96 94 87 bb 2a c6 9c  |nX&..5VW.....*..|\n000007f0  0c 53 87 3c 20 98 ed 8c 0f c8 28 8e 3a 72 e8 22  |.S.< .....(.:r.\"|\n00000800  63 06 51 99 7e 84 8e 4f d3 7e 57 35 8a 11 ff 12  |c.Q.~..O.~W5....|\n00000810  83 17 e7 e4 a9 2a 93 c2 79 de 5c 55 ba 54 23 8e  |.....*..y.\\U.T#.|\n00000820  f0 48 e4 c5 2a e4 1c 1d 47 5b 83 7d 07 57 50 db  |.H..*...G[.}.WP.|\n00000830  9a 4a 44 94 3b 67 43 99 1f 4b fd 0f ee 57 df 9b  |.JD.;gC..K...W..|\n00000840  62 ed 08 06 90 ff 5a 81 25 c5 ed 9f 71 93 b5 de  |b.....Z.%...q...|\n00000850  7c c2 42 fb df b3 81 a1 b3 3a b4 bb 00 33 a1 2d  ||.B......:...3.-|\n00000860  3d 9f 89 fa ab 18 59 2a ce 1b f8 24 ee 55 3e fe  |=.....Y*...$.U>.|\n00000870  af e3 b2 e4 20 95 c8 cc 29 7b 4e d3 60 c0 be 83  |.... ...){N.`...|\n00000880  39 78 c1 29 af 4c f1 97 0b cb 7e 03 fc 5a ee da  |9x.).L....~..Z..|\n00000890  75 98 77 da ef 6c 5a 07 9d c9 32 5d c1 e5 78 9a  |u.w..lZ...2]..x.|\n000008a0  e5 66 8e 1a b6 cb 53 ee db 4e 0f 2f 41 9a 27 ee  |.f....S..N./A.'.|\n000008b0  1b 2b 8a cd 32 1f 76 b0 94 48 42 94 1c 2d d5 df  |.+..2.v..HB..-..|\n000008c0  1d ff 83 7e f6 3b ee 4d d4 62 c3 35 0c b0 48 04  |...~.;.M.b.5..H.|\n000008d0  48 76 d8 e5 45 19 94 20 0d b4 0a e8 35 fa 06 d4  |Hv..E.. ....5...|\n000008e0  59 86 08 7a f1 54 2b 32 57 75 bb 6a 09 c4 11 3a  |Y..z.T+2Wu.j...:|\n000008f0  27 06 8b 81 ae 12 2d 18 14 ae 79 92 ab b1 b9 bc  |'.....-...y.....|\n00000900  f6 a1 75 79 a9 7b 39 2b 53 12 90 11 8f 37 29 37  |..uy.{9+S....7)7|\n00000910  e5 e5 d9 cc 77 3d 9b 97 cd 1f c7 58 c2 8e 05 c0  |....w=.....X....|\n00000920  0d 4b 4f 1d dc cf 54 fb f4 76 8e e6 46 3e ee be  |.KO...T..v..F>..|\n00000930  a0 56 80 9e da 28 f5 17 5d 6f bc e0 be c9 b8 af  |.V...(..]o......|\n00000940  56 fd 2c df e9 11 79 21 df fd 24 ce ff 6d 99 8b  |V.,...y!..$..m..|\n00000950  94 a1 3a 11 e3 f2 6f b3 df a7 16 a0 56 eb 11 ab  |..:...o.....V...|\n00000960  20 05 b9 59 5d 12 17 94 d2 4f ac bc d4 5c dd 98  | ..Y]....O...\\..|\n00000970  8a cf 0a 59 63 e7 c1 90 4b b6 64 70 27 4b f2 bc  |...Yc...K.dp'K..|\n00000980  79 05 55 db 9b 9d 2f bf e6 ce cf 33 33 b4 f7 16  |y.U.../....33...|\n00000990  d7 48 68 0d 7a de c1 12 dc 6f 98 40 7f 07 5a b8  |.Hh.z....o.@..Z.|\n000009a0  76 cb b2 97 2d 2e 1c 94 f6 70 51 ef 35 0e 5c 17  |v...-....pQ.5.\\.|\n000009b0  cd 9c 62 1f 6c 63 0c 79 d9 a9 52 d7 d1 33 00 04  |..b.lc.y..R..3..|\n000009c0  a8 f8 48 d6 e9 e5 01 24 6e 55 3d d4 c5 b0 1e a9  |..H....$nU=.....|\n000009d0  1e 99 88 46 e6 b1 fb da 8f 2c c1 8c 57 00 5b 79  |...F.....,..W.[y|\n000009e0  ee 47 ea 08 dc 22 9a 63 3b 4f e4 54 e4 1d e0 2d  |.G...\".c;O.T...-|\n000009f0  2a 24 3f cf 60 de ea e2 77 7e e8 75 07 90 80 e9  |*$?.`...w~.u....|\n00000a00  36 2d 66 8f bf fe 77 7c 52 ea 6e 55 c8 11 2c 30  |6-f...w|R.nU..,0|\n00000a10  62 a1 b8 ae 9c 78 5a f9 af 41 0f 55 92 45 57 de  |b....xZ..A.U.EW.|\n00000a20  d9 9a b0 af 00 6d 2a bd 1d a6 e9 68 b0 e3 33 73  |.....m*....h..3s|\n00000a30  db 09 2e 6d f0 ce cf 80 20 b6 bd 8d be 4d 35 f2  |...m.... ....M5.|\n00000a40  5e a9 fc 92 a5 d7 d9 76 26 29 6c 83 61 5f 16 2e  |^......v&)l.a_..|\n00000a50  fc 8a 99 67 0d cf 2e 9c 4e 05 2e a0 d7 16 e7 f0  |...g....N.......|\n00000a60  41 5a ad 4e 5f b5 ce 71 1f 69 6f 16 a9 6f 93 97  |AZ.N_..q.io..o..|\n00000a70  d1 d6 9b c1 3f 7b 88 ea eb cb 6a 64 21 9e b8 f7  |....?{....jd!...|\n00000a80  db 50 d5 40 6d af 43 20 4f cb 36 78 33 16 fa 7a  |.P.@m.C O.6x3..z|\n00000a90  98 19 1f cf 8a 02 63 71 75 af 7b 04 67 12 cf 6f  |......cqu.{.g..o|\n00000aa0  fb ea bc d0 8f d1 19 0b 09 36 1d 72 de c2 a4 0e  |.........6.r....|\n00000ab0  23 66 6a 53 44 ae 6f f7 1f b6 d2 7d 74 06 05 3a  |#fjSD.o....}t..:|\n00000ac0  19 ae ac 28 b1 38 20 fa a6 64 b6 b0 81 b3 ff 6e  |...(.8 ..d.....n|\n00000ad0  94 23 ff 5a 63 50 56 4f 90 7f bd 04 6f af 69 cb  |.#.ZcPVO....o.i.|\n00000ae0  18 77 e5 02 9f 41 16 c5 11 32 6b 14 be c8 6c 37  |.w...A...2k...l7|\n00000af0  a2 8f 09 c3 43 aa e3 37 b6 9e 82 83 75 7f b1 9d  |....C..7....u...|\n00000b00  8f bf ca 6e 45 3c d4 73 08 aa d5 b5 cb 85 af b4  |...nE<.s........|\n00000b10  4e 77 08 e0 a9 a1 9a 6c 0f 2e 2c 8b 16 12 55 f5  |Nw.....l..,...U.|\n00000b20  b0 c0 7b 41 58 65 21 77 02 47 90 13 a5 59 6e 2f  |..{AXe!w.G...Yn/|\n00000b30  b3 5a c5 48 7d 5b f5 38 7c 48 7f 35 1d 50 be 54  |.Z.H}[.8|H.5.P.T|\n00000b40  61 41 0f 68 0c f2 51 75 b2 4c b7 56 76 b9 c6 68  |aA.h..Qu.L.Vv..h|\n00000b50  43 c2 55 a9 05 64 a3 36 6d 39 37 51 bb 79 e6 60  |C.U..d.6m97Q.y.`|\n00000b60  46 ae 8c f5 d2 a1 6a 7d 2d 82 8e eb d7 f1 4f 0d  |F.....j}-.....O.|\n00000b70  11 ef ef a5 48 5c 16 fd 07 a6 26 07 af 76 27 08  |....H\\....&..v'.|\n00000b80  af f5 c0 f6 9c 82 00 6a 11 2f f5 3c d3 38 dd 47  |.......j./.<.8.G|\n00000b90  35 cd b2 6f 60 9f d8 dd 87 52 71 76 0d ba c1 d2  |5..o`....Rqv....|\n00000ba0  65 68 23 24 66 fc 68 09 85 e1 da 14 eb ab c5 bc  |eh#$f.h.........|\n00000bb0  6b ac cd c8 fb 6a dd 28 53 6f fb 1a 45 f3 f6 d2  |k....j.(So..E...|\n00000bc0  ec 34 be 8c c8 49 85 2f c6 80 ce 01 e5 31 11 93  |.4...I./.....1..|\n00000bd0  cc df 43 9c 35 63 b3 92 bf 0c a5 53 85 e8 4b 4c  |..C.5c.....S..KL|\n00000be0  d0 9a 3d a9 a9 d3 56 8d 76 8e 1d 88 a7 98 a5 e2  |..=...V.v.......|\n00000bf0  a5 c6 3f 06 50 b8 0e 91 9d ab 55 f7 32 7a e6 74  |..?.P.....U.2z.t|\n00000c00  75 a8 e6 c8 de 9e 4a 3e 8d 0a da 9d 5b 77 7c b3  |u.....J>....[w|.|\n00000c10  ba aa ab f5 3c 83 b8 5e b7 bb 3a 74 bf d3 7f 4c  |....<..^..:t...L|\n00000c20  09 fb a3 0c a0 e3 a1 3b e0 18 10 33 1f f1 dd 26  |.......;...3...&|\n00000c30  63 0a 38 e0 f9 5e 1e 53 e5 d7 15 ef 07 88 76 88  |c.8..^.S......v.|\n00000c40  4d 2f 67 16 b6 8f b5 33 49 35 47 a3 19 6c b8 25  |M/g....3I5G..l.%|\n00000c50  00 29 f1 46 f9 21 15 68 eb 75 c1 d2 74 71 c2 e3  |.).F.!.h.u..tq..|\n00000c60  dd a9 e3 6b 7f 8d 08 3b c3 ac 37 62 1b 24 e4 83  |...k...;..7b.$..|\n00000c70  1d a0 12 e5 2c 8d ab b1 54 38 81 41 c2 cd 57 1a  |....,...T8.A..W.|\n00000c80  12 71 05 bf 44 3d d2 74 9b fb 3b 34 f1 5e df 4a  |.q..D=.t..;4.^.J|\n00000c90  76 45 fc e9 7a 8f 6f b3 0a 09 47 ee 59 78 55 7e  |vE..z.o...G.YxU~|\n00000ca0  66 90 72 85 77 14 ab b3 09 90 15 2b 52 b7 45 8e  |f.r.w......+R.E.|\n00000cb0  ba a8 72 40 98 99 24 84 27 81 5d 19 4d 78 69 40  |..r@..$.'.].Mxi@|\n00000cc0  93 bc 6e 30 03 c6 4f a2 a4 38 5d 45 0a f3 5e 97  |..n0..O..8]E..^.|\n00000cd0  51 e2 99 5b 98 b1 a6 93 b6 f7 02 e9 73 b8 40 7f  |Q..[........s.@.|\n00000ce0  92 49 d3 4a c7 47 e0 f8 85 5a b0 05 59 93 6f 44  |.I.J.G...Z..Y.oD|\n00000cf0  a1 42 f3 b4 93 78 bd c0 a4 e5 cb 22 9f 3c 54 ab  |.B...x.....\".<T.|\n00000d00  1e a9 e3 08 aa 77 36 b8 88 7b 29 44 6b 96 60 54  |.....w6..{)Dk.`T|\n00000d10  06 76 3c 21 a8 03 4b e9 35 4e 91 d9 69 3f d9 3e  |.v<!..K.5N..i?.>|\n00000d20  3a 9c ef 41 1d 46 83 88 65 38 e2 d5 0b 2c 02 37  |:..A.F..e8...,.7|\n00000d30  5b 9e 44 53 3e 54 8b 38 4d 20 ea 05 79 9f 03 bd  |[.DS>T.8M ..y...|\n00000d40  bf ca f9 ec fa 39 4b 84 25 53 c6 d3 39 fb cf 40  |.....9K.%S..9..@|\n00000d50  78 b8 ba 87 e6 ef 7f 32 8e 74 36 db 86 fd 48 01  |x......2.t6...H.|\n00000d60  b0 3f d1 59 9a 69 aa bd 2e e3 d7 6d 72 2b bf e6  |.?.Y.i.....mr+..|\n00000d70  86 9d 75 31 7a c6 09 99 25 d1 83 13 39 5c 1b 6d  |..u1z...%...9\\.m|\n00000d80  d2 8c 9c b7 10 a9 d9 01 1a 35 3b 5b e5 10 50 c2  |.........5;[..P.|\n00000d90  0e a8 1b f8 20 47 ec 98 cd ca 83 c5 b6 49 54 7c  |.... G.......IT||\n00000da0  03 29 90 10 e9 7f 6a 2b fd 61 ed 4f c4 56 e4 60  |.)....j+.a.O.V.`|\n00000db0  73 28 21 91 c5 35 9d 7f 14 49 13 cf c8 5f d4 c0  |s(!..5...I..._..|\n00000dc0  86 49 f2 91 1a ff 1f f5 37 a2 f8 9d 4c 77 3a cf  |.I......7...Lw:.|\n00000dd0  4d 28 fa 0f b4 b7 9a 0e 47 7d 09 d7 d5 11 11 f4  |M(......G}......|\n00000de0  17 13 1e 9a 6f ae cd 3c 3e 08 54 6e 27 74 f4 07  |....o..<>.Tn't..|\n00000df0  79 f5 52 48 5f 8b a4 1a 79 4e ac b4 e7 db 1a 67  |y.RH_...yN.....g|\n00000e00  58 ea 7a bf 70 cf 20 e9 6d 40 60 e5 06 cd 74 2c  |X.z.p. .m@`...t,|\n00000e10  75 c8 98 8b 1c 4d 16 52 bb f1 b5 ae b7 cf f4 10  |u....M.R........|\n00000e20  16 ef 72 45 10 1b b1 78 8f bd 8f 57 fe f3 1e df  |..rE...x...W....|\n00000e30  aa a2 bb 4c b5 4b 7e 4a 9a ec a1 c3 38 66 94 3e  |...L.K~J....8f.>|\n00000e40  a0 cc 5a 84 b8 c8 7f 6e 9f 2a a3 ee 39 05 fb c6  |..Z....n.*..9...|\n00000e50  fd d2 a9 d1 3b 16 94 a7 2a d1 4a 53 79 3d 14 1e  |....;...*.JSy=..|\n00000e60  e3 4d 85 58 c9 7a f7 0f eb 3b 69 f1 83 37 62 1a  |.M.X.z...;i..7b.|\n00000e70  af 3e 79 08 71 c7 90 66 65 5b 38 be 77 6d ed 9b  |.>y.q..fe[8.wm..|\n00000e80  6d 34 78 4f e5 76 87 7c 8e 9e 26 ce d4 96 8f 09  |m4xO.v.|..&.....|\n00000e90  d5 39 5d 09 e7 9f d4 3c 79 f6 41 5e d8 61 bf e9  |.9]....<y.A^.a..|\n00000ea0  b3 e4 14 97 17 16 a9 2b fe 10 90 62 10 2e ac ad  |.......+...b....|\n00000eb0  33 37 e0 79 d8 54 72 41 15 d3 ff 51 e4 a4 ed 39  |37.y.TrA...Q...9|\n00000ec0  45 fb f4 a7 57 ed 38 80 dd 69 e5 72 76 59 b1 cb  |E...W.8..i.rvY..|\n00000ed0  27 c5 45 62 c1 f7 66 cd 1e e2 e7 66 69 86 f6 f1  |'.Eb..f....fi...|\n00000ee0  ae a3 02 60 91 9c f5 52 af c1 be 02 dc 31 73 5a  |...`...R.....1sZ|\n00000ef0  7a 71 e8 1d e9 ed 20 ee 67 ba d2 d1 44 90 f6 d0  |zq.... .g...D...|\n00000f00  68 0a d2 55 7c 8f a8 f9 9e 5c 79 50 2e 42 35 f8  |h..U|....\\yP.B5.|\n00000f10  a1 81 b7 3e dc ae 85 07 de 81 36 cd 47 8f 48 ff  |...>......6.G.H.|\n00000f20  aa f5 74 82 cf 09 a8 d8 37 8e 07 33 da d9 ae db  |..t.....7..3....|\n00000f30  0a 39 60 46 7e 37 5f 2f 40 dc 32 8a 68 75 1d c6  |.9`F~7_/@.2.hu..|\n00000f40  c0 7e 7d bf a6 1a c1 43 ec 9c 84 d7 c4 d0 34 cb  |.~}....C......4.|\n00000f50  52 d7 c5 76 1a 8a 31 f6 06 db 56 9a 12 ce 07 41  |R..v..1...V....A|\n00000f60  41 10 cb eb 66 70 29 58 05 1f b2 cb a9 60 43 ce  |A...fp)X.....`C.|\n00000f70  e4 22 2a 11 81 a9 a4 4a 84 54 2d c4 dc f2 10 ad  |.\"*....J.T-.....|\n00000f80  d4 ec cd 00 2d 3c 94 6a b3 1c dd 54 1f 74 3d 7e  |....-<.j...T.t=~|\n00000f90  cc 6e 4b cc fb a7 ee a1 58 b0 7f 66 56 3a 0d 24  |.nK.....X..fV:.$|\n00000fa0  ba d9 b6 2a 30 a8 89 12 7a 69 38 5a 4c b1 f7 76  |...*0...zi8ZL..v|\n00000fb0  77 7a a8 3d e7 29 0d 64 aa b7 ad 9b d4 cc 30 9c  |wz.=.).d......0.|\n00000fc0  dd 99 e9 ab 16 eb 7c d8 e8 e3 17 54 d3 20 fe c1  |......|....T. ..|\n00000fd0  be 8e f8 74 5a bb 34 b8 ea 2f 82 f1 0a a9 7b d1  |...tZ.4../....{.|\n00000fe0  5b 85 fc 56 25 b2 47 19 cf 6b 26 52 cb ca b7 71  |[..V%.G..k&R...q|\n00000ff0  f0 5f ff e2 6c 5f 25 15 75 de 2b cd 3e 2f 49 6f  |._..l_%.u.+.>/Io|",
+  "hex_rows": [
+    {
+      "ascii": "GSBDISK1PART....",
+      "hex": "47 53 42 44 49 53 4b 31 50 41 52 54 00 00 00 00",
+      "offset": 0
+    },
+    {
+      "ascii": "................",
+      "hex": "ff 1f 00 00 02 00 00 00 ff 1f 00 00 00 00 00 00",
+      "offset": 16
+    },
+    {
+      "ascii": "GSB-MOVE|PART|00",
+      "hex": "47 53 42 2d 4d 4f 56 45 7c 50 41 52 54 7c 30 30",
+      "offset": 32
+    },
+    {
+      "ascii": "8191|4K.........",
+      "hex": "38 31 39 31 7c 34 4b 00 00 00 00 00 00 00 00 00",
+      "offset": 48
+    },
+    {
+      "ascii": "...y~.....'9.r..",
+      "hex": "9c 2e ec 79 7e 97 0a 9d 10 80 27 39 d1 72 a6 d7",
+      "offset": 64
+    },
+    {
+      "ascii": "\"SP...]L.e.k....",
+      "hex": "22 53 50 82 b0 8e 5d 4c ce 65 f6 6b dc e1 8b 1a",
+      "offset": 80
+    },
+    {
+      "ascii": "u..Fp...%.(K5...",
+      "hex": "75 ea b1 46 70 ca 01 87 25 9b 28 4b 35 94 e2 e8",
+      "offset": 96
+    },
+    {
+      "ascii": ".W..\".&..?...H}.",
+      "hex": "c8 57 01 9a 22 ed 26 03 f6 3f ef c3 fa 48 7d 84",
+      "offset": 112
+    },
+    {
+      "ascii": "...}....^...\"u..",
+      "hex": "f6 e1 00 7d 91 df 11 b5 5e 01 f5 bb 22 75 89 b0",
+      "offset": 128
+    },
+    {
+      "ascii": "{..a.~ZSI....9c.",
+      "hex": "7b d7 e4 61 c2 7e 5a 53 49 1a ef c4 2e 39 63 ba",
+      "offset": 144
+    },
+    {
+      "ascii": ".^....|.'....L..",
+      "hex": "e4 5e 0c bd 0c 9e 7c f4 27 a8 c0 a9 b8 4c ae 08",
+      "offset": 160
+    },
+    {
+      "ascii": "..wf.....i.sXI.f",
+      "hex": "f8 ca 77 66 ad 01 8d cb 1d 69 af 73 58 49 10 66",
+      "offset": 176
+    },
+    {
+      "ascii": ".V.k...g..\")6.U.",
+      "hex": "b8 56 cf 6b d0 c8 81 67 b0 ea 22 29 36 d7 55 d5",
+      "offset": 192
+    },
+    {
+      "ascii": "w..z...B.._..,.x",
+      "hex": "77 11 e2 7a e1 13 a1 42 a3 8c 5f 87 e8 2c 8e 78",
+      "offset": 208
+    },
+    {
+      "ascii": "mX...m2.F:..../s",
+      "hex": "6d 58 89 ff 17 6d 32 bf 46 3a 12 c1 f2 ef 2f 73",
+      "offset": 224
+    },
+    {
+      "ascii": "....X.'...Lj2..e",
+      "hex": "87 f6 e5 1d 58 03 27 fe a4 c5 4c 6a 32 a3 af 65",
+      "offset": 240
+    },
+    {
+      "ascii": "J....r....p6...e",
+      "hex": "4a 8a bb b1 df 72 93 85 ca 93 70 36 fb 85 f0 65",
+      "offset": 256
+    },
+    {
+      "ascii": "-.....~..i......",
+      "hex": "2d a0 de e0 9c 1b 7e e0 f0 69 ed f0 f0 06 15 93",
+      "offset": 272
+    },
+    {
+      "ascii": ".....+IUXf.....$",
+      "hex": "bb cc 06 ce 17 2b 49 55 58 66 a1 88 e5 e3 d4 24",
+      "offset": 288
+    },
+    {
+      "ascii": "M.)T..8...(.r.B.",
+      "hex": "4d eb 29 54 10 11 38 e8 04 1a 28 f5 72 94 42 a2",
+      "offset": 304
+    },
+    {
+      "ascii": "A..v..N|.<E.<N.6",
+      "hex": "41 cb f1 76 d0 eb 4e 7c fc 3c 45 c2 3c 4e 91 36",
+      "offset": 320
+    },
+    {
+      "ascii": "%1{......k.....K",
+      "hex": "25 31 7b da 07 9e e1 ac 89 6b 9d 93 d7 8e a9 4b",
+      "offset": 336
+    },
+    {
+      "ascii": "p;........}Q.v.K",
+      "hex": "70 3b f9 03 99 89 84 f3 c2 a7 7d 51 a0 76 0e 4b",
+      "offset": 352
+    },
+    {
+      "ascii": ".3.....#.r....VA",
+      "hex": "18 33 e2 9d ba df ad 23 ef 72 11 de c6 eb 56 41",
+      "offset": 368
+    },
+    {
+      "ascii": ".S7...a....un...",
+      "hex": "dd 53 37 e0 d9 92 61 d4 9d f5 95 75 6e 95 fd 1e",
+      "offset": 384
+    },
+    {
+      "ascii": ".$....%x.S#....W",
+      "hex": "9d 24 bf c4 c0 af 25 78 9f 53 23 f9 13 b6 ac 57",
+      "offset": 400
+    },
+    {
+      "ascii": "!.j...........).",
+      "hex": "21 bc 6a d8 87 e0 e8 c9 d5 fd b0 d0 cb de 29 11",
+      "offset": 416
+    },
+    {
+      "ascii": "8H....r......9%.",
+      "hex": "38 48 cd d9 11 c5 72 f8 09 bd f8 f1 f2 39 25 81",
+      "offset": 432
+    },
+    {
+      "ascii": ".m?.Xt....;x..`#",
+      "hex": "b9 6d 3f ca 58 74 ff 00 cb 17 3b 78 d1 ed 60 23",
+      "offset": 448
+    },
+    {
+      "ascii": "$Wb..0,. ..Z...:",
+      "hex": "24 57 62 cf 8e 30 2c 12 20 88 e3 5a d2 da bf 3a",
+      "offset": 464
+    },
+    {
+      "ascii": "...n..R.#Q1e...f",
+      "hex": "0c 1b f1 6e a5 eb 52 15 23 51 31 65 cf 82 d8 66",
+      "offset": 480
+    },
+    {
+      "ascii": "..F:Q.C...D....S",
+      "hex": "c5 09 46 3a 51 9f 43 df 1d cc 44 d7 cf b0 a4 53",
+      "offset": 496
+    },
+    {
+      "ascii": "Qc.aAf..,.^p[..J",
+      "hex": "51 63 84 61 41 66 9b ef 2c ca 5e 70 5b 93 ed 4a",
+      "offset": 512
+    },
+    {
+      "ascii": "..d#.!.....'!IS.",
+      "hex": "f4 1b 64 23 06 21 9f 11 ef 04 f1 27 21 49 53 18",
+      "offset": 528
+    },
+    {
+      "ascii": "...\\..(.....7...",
+      "hex": "ae ca a6 5c 05 eb 28 b8 b5 d8 bc 1d 37 1a c5 ad",
+      "offset": 544
+    },
+    {
+      "ascii": "R4....b..7......",
+      "hex": "52 34 94 04 c3 b6 62 fa b7 37 a9 cd f0 7f c9 95",
+      "offset": 560
+    },
+    {
+      "ascii": "....%..?...k.s..",
+      "hex": "7f 1a 8b e6 25 9a 89 3f 0a fc c0 6b 11 73 e7 ed",
+      "offset": 576
+    },
+    {
+      "ascii": "..a...|....J....",
+      "hex": "12 8a 61 c9 dd d4 7c e8 04 2e ac 4a 94 cc e8 98",
+      "offset": 592
+    },
+    {
+      "ascii": "L..L....Z^.'....",
+      "hex": "4c a4 aa 4c 1f a2 1f 18 5a 5e 85 27 c5 0f 13 ff",
+      "offset": 608
+    },
+    {
+      "ascii": "..FI.f(....F....",
+      "hex": "92 9e 46 49 02 66 28 9a de 02 90 46 d1 19 0d b5",
+      "offset": 624
+    },
+    {
+      "ascii": "e1....d...@@..zb",
+      "hex": "65 31 8f 1e 88 f8 64 ee a8 ff 40 40 a9 1d 7a 62",
+      "offset": 640
+    },
+    {
+      "ascii": "ng......k...0.Y.",
+      "hex": "6e 67 fd fc 9d fe 11 05 6b 0c ab 1c 30 f3 59 e4",
+      "offset": 656
+    },
+    {
+      "ascii": "_....A.eo=......",
+      "hex": "5f cc 03 b1 a4 41 9c 65 6f 3d e0 f9 f4 f8 1b db",
+      "offset": 672
+    },
+    {
+      "ascii": "..c..+.P.7.s.I<*",
+      "hex": "87 f9 63 98 9b 2b 7f 50 b7 37 09 73 04 49 3c 2a",
+      "offset": 688
+    },
+    {
+      "ascii": ".....}cA.....X.y",
+      "hex": "0b fb 07 0f d0 7d 63 41 e9 8e f0 dd 9a 58 96 79",
+      "offset": 704
+    },
+    {
+      "ascii": ".d.!...Rs.rg8..k",
+      "hex": "d9 64 05 21 f3 dd f3 52 73 01 72 67 38 a4 92 6b",
+      "offset": 720
+    },
+    {
+      "ascii": ".../P.b.7.@.[zT.",
+      "hex": "c5 07 ae 2f 50 c7 62 94 37 ee 40 de 5b 7a 54 0e",
+      "offset": 736
+    },
+    {
+      "ascii": ")m%1...K:N...).G",
+      "hex": "29 6d 25 31 1d b6 eb 4b 3a 4e ad 17 ef 29 16 47",
+      "offset": 752
+    },
+    {
+      "ascii": "8^|.M.....T.G&..",
+      "hex": "38 5e 7c f8 4d 02 9a 7f f7 0a 54 85 47 26 91 b8",
+      "offset": 768
+    },
+    {
+      "ascii": "w.W.@J...`......",
+      "hex": "77 9b 57 cb 40 4a be d2 c9 60 ac 89 07 e7 b6 85",
+      "offset": 784
+    },
+    {
+      "ascii": "...O.D.[..6....u",
+      "hex": "ef b2 8d 4f 14 44 e2 5b c8 99 36 bd 06 e8 c1 75",
+      "offset": 800
+    },
+    {
+      "ascii": "....+..n..78:...",
+      "hex": "af 04 ee 8e 2b 1e 9e 6e 96 80 37 38 3a 05 fd fb",
+      "offset": 816
+    },
+    {
+      "ascii": "...v4q..Q.uk.GB.",
+      "hex": "b1 92 90 76 34 71 97 86 51 0f 75 6b c5 47 42 b9",
+      "offset": 832
+    },
+    {
+      "ascii": ".m......#3S`.e.>",
+      "hex": "e5 6d ed b4 cb bc 98 f0 23 33 53 60 12 65 1a 3e",
+      "offset": 848
+    },
+    {
+      "ascii": "F..4A.|j..V.....",
+      "hex": "46 c2 be 34 41 bf 7c 6a f6 d3 56 05 f1 f2 ea 87",
+      "offset": 864
+    },
+    {
+      "ascii": "..=..x.....=4..N",
+      "hex": "ed a9 3d 1a 18 78 a7 f1 17 1e d4 3d 34 c8 e1 4e",
+      "offset": 880
+    },
+    {
+      "ascii": "...p-g3z.a...n.{",
+      "hex": "f4 e5 e0 70 2d 67 33 7a 85 61 f7 2e 8d 6e c5 7b",
+      "offset": 896
+    },
+    {
+      "ascii": "......M..K..H.`.",
+      "hex": "08 f7 16 15 98 0a 4d f1 a0 4b e6 bf 48 d2 60 df",
+      "offset": 912
+    },
+    {
+      "ascii": ".j......89..s...",
+      "hex": "9f 6a 04 0e a4 ce c1 f6 38 39 b6 a3 73 d5 a4 13",
+      "offset": 928
+    },
+    {
+      "ascii": "fgS..{.=..;..7..",
+      "hex": "66 67 53 d5 fb 7b dc 3d 1c ed 3b a3 ba 37 cd 8b",
+      "offset": 944
+    },
+    {
+      "ascii": "J....};..;j...A.",
+      "hex": "4a d2 1c e0 c0 7d 3b fa be 3b 6a b9 14 89 41 f2",
+      "offset": 960
+    },
+    {
+      "ascii": ")_pr..P...L.....",
+      "hex": "29 5f 70 72 f5 86 50 7f b7 a9 4c ae a5 e5 c0 1f",
+      "offset": 976
+    },
+    {
+      "ascii": "2...\\K&.1.......",
+      "hex": "32 c6 94 fb 5c 4b 26 b1 31 89 ce c2 c0 0a d3 02",
+      "offset": 992
+    },
+    {
+      "ascii": ".s..y..z........",
+      "hex": "f1 73 cf b0 79 e7 c2 7a 9a 0d 8b bc 88 ed fc ef",
+      "offset": 1008
+    },
+    {
+      "ascii": "....X..3.+....o.",
+      "hex": "df b2 d3 9f 58 be af 33 09 2b c2 9d db c8 6f 11",
+      "offset": 1024
+    },
+    {
+      "ascii": ".._d...xL.2...1.",
+      "hex": "e8 cb 5f 64 87 87 9b 78 4c ad 32 05 1a ae 31 b0",
+      "offset": 1040
+    },
+    {
+      "ascii": "....F..>+.e\".F..",
+      "hex": "95 d4 83 1d 46 ed ab 3e 2b 9f 65 22 cf 46 13 ac",
+      "offset": 1056
+    },
+    {
+      "ascii": "~'....W-W.@Hl...",
+      "hex": "7e 27 81 b4 de 95 57 2d 57 e0 40 48 6c c9 df 10",
+      "offset": 1072
+    },
+    {
+      "ascii": "................",
+      "hex": "91 a1 fd cc 9a b9 2e b9 7f b4 d6 1c 8d d9 b3 9d",
+      "offset": 1088
+    },
+    {
+      "ascii": "87..]..<6.4..\"..",
+      "hex": "38 37 b1 83 5d c4 c6 3c 36 db 34 01 f2 22 7f cb",
+      "offset": 1104
+    },
+    {
+      "ascii": "V..S.`W0...i..>.",
+      "hex": "56 10 f8 53 f7 60 57 30 93 de 95 69 ca c7 3e 93",
+      "offset": 1120
+    },
+    {
+      "ascii": "-.e....#...... .",
+      "hex": "2d d9 65 03 b1 a3 ee 23 87 0d 05 f4 bf 1e 20 b3",
+      "offset": 1136
+    },
+    {
+      "ascii": "/.m.....71..$.n.",
+      "hex": "2f 19 6d 1e be f8 f0 a1 37 31 90 9f 24 af 6e 02",
+      "offset": 1152
+    },
+    {
+      "ascii": "..J..p..0u.k..R.",
+      "hex": "a1 ff 4a ce e0 70 8c 8c 30 75 b3 6b 7f c8 52 fd",
+      "offset": 1168
+    },
+    {
+      "ascii": "bheK]... g...|J.",
+      "hex": "62 68 65 4b 5d b9 e0 fb 20 67 a9 b5 d2 7c 4a 19",
+      "offset": 1184
+    },
+    {
+      "ascii": ".n.r..c...|....u",
+      "hex": "cf 6e 98 72 9d 98 63 08 18 b4 7c 9a 02 b7 a1 75",
+      "offset": 1200
+    },
+    {
+      "ascii": "u..N.....J...J.\\",
+      "hex": "75 1b d8 4e ec 09 9b a8 f7 4a c5 12 9c 4a 83 5c",
+      "offset": 1216
+    },
+    {
+      "ascii": "e.=.z.M...\\..mF.",
+      "hex": "65 0e 3d 82 7a d2 4d 95 de 98 5c a9 9c 6d 46 be",
+      "offset": 1232
+    },
+    {
+      "ascii": "...J'...V...K...",
+      "hex": "ae f5 bf 4a 27 e1 c4 88 56 14 1d 86 4b cb 92 d2",
+      "offset": 1248
+    },
+    {
+      "ascii": "..j...RR%<j.q..B",
+      "hex": "9f f1 6a 08 8e ce 52 52 25 3c 6a 04 71 a3 b9 42",
+      "offset": 1264
+    },
+    {
+      "ascii": "5........xMq.F..",
+      "hex": "35 93 16 a7 b2 b2 80 19 05 78 4d 71 e7 46 9b 10",
+      "offset": 1280
+    },
+    {
+      "ascii": "w...k.`.w...&=\\.",
+      "hex": "77 d8 c7 08 6b 15 60 8c 77 85 c2 03 26 3d 5c d5",
+      "offset": 1296
+    },
+    {
+      "ascii": ".....#..r..\\}q.(",
+      "hex": "b7 c1 e7 b6 c3 23 ba b7 72 a4 85 5c 7d 71 e3 28",
+      "offset": 1312
+    },
+    {
+      "ascii": "......nj.j.g..J.",
+      "hex": "01 8c 9d c8 c0 f1 6e 6a d9 6a 04 67 93 16 4a a4",
+      "offset": 1328
+    },
+    {
+      "ascii": ".R.#..&..}...A..",
+      "hex": "e1 52 f4 23 8e b9 26 ac ed 7d b2 03 04 41 cf 16",
+      "offset": 1344
+    },
+    {
+      "ascii": "...q...Q..X.1k..",
+      "hex": "12 d3 c4 71 b3 8b a9 51 04 9b 58 d6 31 6b 17 df",
+      "offset": 1360
+    },
+    {
+      "ascii": ".PS.8.d&.y....].",
+      "hex": "9c 50 53 97 38 8e 64 26 7f 79 f3 1d bb 11 5d 99",
+      "offset": 1376
+    },
+    {
+      "ascii": "1.sn>.m....a.A..",
+      "hex": "31 c0 73 6e 3e e6 6d cd b6 12 dd 61 17 41 1d 8a",
+      "offset": 1392
+    },
+    {
+      "ascii": "...ZH\\.j!l..\"O.A",
+      "hex": "92 e6 15 5a 48 5c 11 6a 21 6c f5 d2 22 4f 17 41",
+      "offset": 1408
+    },
+    {
+      "ascii": ".E..A..^K..7...m",
+      "hex": "07 45 a8 a4 41 dd ef 5e 4b a4 03 37 9f 0a 8b 6d",
+      "offset": 1424
+    },
+    {
+      "ascii": "....m.OS{.b.?Gr.",
+      "hex": "e9 fa a0 e6 6d 93 4f 53 7b c1 62 7f 3f 47 72 c9",
+      "offset": 1440
+    },
+    {
+      "ascii": "D.....a.hw.4.3..",
+      "hex": "44 ef db 8a bc 82 61 eb 68 77 b1 34 d5 33 06 94",
+      "offset": 1456
+    },
+    {
+      "ascii": ".**$j8.....oE...",
+      "hex": "d6 2a 2a 24 6a 38 19 a8 f4 ec 94 6f 45 a9 bf 16",
+      "offset": 1472
+    },
+    {
+      "ascii": " .K...w....u0...",
+      "hex": "20 e1 4b ca 0e e7 77 84 86 2e 1e 75 30 c0 1b d2",
+      "offset": 1488
+    },
+    {
+      "ascii": "p.|....mb;1....X",
+      "hex": "70 8d 7c cd 88 c3 9f 6d 62 3b 31 df 17 fe a8 58",
+      "offset": 1504
+    },
+    {
+      "ascii": "..l.u....-.c{.r.",
+      "hex": "8e dc 6c 01 75 c7 cf c3 0d 2d ec 63 7b c8 72 a2",
+      "offset": 1520
+    },
+    {
+      "ascii": ".(..x....:....:.",
+      "hex": "d1 28 10 fc 78 c1 c5 c1 ec 3a bb f2 1d eb 3a e8",
+      "offset": 1536
+    },
+    {
+      "ascii": ".sC..s.$.o.I....",
+      "hex": "8c 73 43 ba 95 73 eb 24 ba 6f cd 49 13 c9 1a 9d",
+      "offset": 1552
+    },
+    {
+      "ascii": ".l....U..~oHmZ3l",
+      "hex": "cf 6c fd 9b dd d5 55 06 b0 7e 6f 48 6d 5a 33 6c",
+      "offset": 1568
+    },
+    {
+      "ascii": ".t....Q*(..S.4..",
+      "hex": "af 74 10 1e 1a bf 51 2a 28 d0 bc 53 87 34 9d b6",
+      "offset": 1584
+    },
+    {
+      "ascii": "Ia.~..z.0...,.W4",
+      "hex": "49 61 b5 7e 1d ae 7a aa 30 c9 96 c4 2c cc 57 34",
+      "offset": 1600
+    },
+    {
+      "ascii": "j.r.S....oH....(",
+      "hex": "6a 87 72 89 53 1b cf ee 02 6f 48 16 a7 bf 85 28",
+      "offset": 1616
+    },
+    {
+      "ascii": "..h....0....t.,_",
+      "hex": "18 f1 68 95 02 e4 fd 30 a4 19 f6 10 74 db 2c 5f",
+      "offset": 1632
+    },
+    {
+      "ascii": "3...i.t.........",
+      "hex": "33 10 f6 e6 69 eb 74 de eb ca 08 bc 17 b2 f4 f5",
+      "offset": 1648
+    },
+    {
+      "ascii": "..lf.N...+.!.!.)",
+      "hex": "84 e0 6c 66 df 4e be 0d c2 2b 8d 21 9c 21 e1 29",
+      "offset": 1664
+    },
+    {
+      "ascii": "....5.&a.>.T.P[.",
+      "hex": "ab 02 e4 de 35 18 26 61 c4 3e 99 54 d0 50 5b 17",
+      "offset": 1680
+    },
+    {
+      "ascii": ".gx.<_+.M.,..t..",
+      "hex": "8c 67 78 e9 3c 5f 2b ab 4d a0 2c a4 fc 74 91 94",
+      "offset": 1696
+    },
+    {
+      "ascii": "c..N.....`.zB...",
+      "hex": "63 98 17 4e cc bc 0b bf 9b 60 ff 7a 42 bb ea b9",
+      "offset": 1712
+    },
+    {
+      "ascii": "...a.......#}Z.o",
+      "hex": "dc d4 ff 61 0e fd fe db db e6 ec 23 7d 5a b1 6f",
+      "offset": 1728
+    },
+    {
+      "ascii": "Q*.....6..0.Zq.c",
+      "hex": "51 2a d5 18 e3 f4 00 36 9e 9b 30 17 5a 71 bd 63",
+      "offset": 1744
+    },
+    {
+      "ascii": "...........~d.s.",
+      "hex": "0a ce df 9d eb b7 bc 9d 93 ab 06 7e 64 a9 73 07",
+      "offset": 1760
+    },
+    {
+      "ascii": "k.9R>POg;....b`.",
+      "hex": "6b 1d 39 52 3e 50 4f 67 3b c8 f7 9e 7f 62 60 f1",
+      "offset": 1776
+    },
+    {
+      "ascii": "`td.M{z.w..[..7.",
+      "hex": "60 74 64 e2 4d 7b 7a fb 77 dd cb 5b 90 c0 37 b9",
+      "offset": 1792
+    },
+    {
+      "ascii": "...^..K6.I...HG.",
+      "hex": "8b de 90 5e f4 d6 4b 36 8c 49 f5 c1 f0 48 47 17",
+      "offset": 1808
+    },
+    {
+      "ascii": "..?..}<.B....._.",
+      "hex": "00 1f 3f f0 b9 7d 3c c9 42 a2 8e bf 18 a5 5f 9c",
+      "offset": 1824
+    },
+    {
+      "ascii": "..C..p.......Q).",
+      "hex": "dc d4 43 10 10 70 f2 1c 2e f5 9e ea d6 51 29 c1",
+      "offset": 1840
+    },
+    {
+      "ascii": ".A-..DVB.K......",
+      "hex": "1a 41 2d b6 e9 44 56 42 bb 4b ee c3 0d 89 c0 1f",
+      "offset": 1856
+    },
+    {
+      "ascii": "b.M.4\\..e{x..^..",
+      "hex": "62 a2 4d e4 34 5c 16 d7 65 7b 78 eb 85 5e c6 b7",
+      "offset": 1872
+    },
+    {
+      "ascii": "t`.).......|....",
+      "hex": "74 60 a4 29 8b b6 f7 ab 8f bd 87 7c bd a7 d6 8e",
+      "offset": 1888
+    },
+    {
+      "ascii": "......m.*.,B....",
+      "hex": "af 1c dd 80 94 94 6d df 2a f5 2c 42 1d e8 cd 1e",
+      "offset": 1904
+    },
+    {
+      "ascii": "8.P.5.n..3A..z..",
+      "hex": "38 c7 50 a6 35 f6 6e b1 ec 33 41 1b 05 7a e2 d2",
+      "offset": 1920
+    },
+    {
+      "ascii": "U.X..T...Z?A.k.W",
+      "hex": "55 9d 58 a1 a5 54 c9 00 cd 5a 3f 41 db 6b dd 57",
+      "offset": 1936
+    },
+    {
+      "ascii": "...la7..B..!....",
+      "hex": "b5 10 1d 6c 61 37 cc a1 42 d2 d7 21 06 c2 1f ed",
+      "offset": 1952
+    },
+    {
+      "ascii": ";.b./....#..d.^.",
+      "hex": "3b 87 62 80 2f d3 aa cb 86 23 a0 95 64 04 5e 0e",
+      "offset": 1968
+    },
+    {
+      "ascii": "Y<..W..B.z..../T",
+      "hex": "59 3c b1 0d 57 df af 42 06 7a ab b1 e7 df 2f 54",
+      "offset": 1984
+    },
+    {
+      "ascii": "...6.k.M......I.",
+      "hex": "e6 ee d7 36 d6 6b 92 4d 98 c2 e8 b4 07 98 49 c3",
+      "offset": 2000
+    },
+    {
+      "ascii": "nX&..5VW.....*..",
+      "hex": "6e 58 26 ad d8 35 56 57 e5 96 94 87 bb 2a c6 9c",
+      "offset": 2016
+    },
+    {
+      "ascii": ".S.< .....(.:r.\"",
+      "hex": "0c 53 87 3c 20 98 ed 8c 0f c8 28 8e 3a 72 e8 22",
+      "offset": 2032
+    },
+    {
+      "ascii": "c.Q.~..O.~W5....",
+      "hex": "63 06 51 99 7e 84 8e 4f d3 7e 57 35 8a 11 ff 12",
+      "offset": 2048
+    },
+    {
+      "ascii": ".....*..y.\\U.T#.",
+      "hex": "83 17 e7 e4 a9 2a 93 c2 79 de 5c 55 ba 54 23 8e",
+      "offset": 2064
+    },
+    {
+      "ascii": ".H..*...G[.}.WP.",
+      "hex": "f0 48 e4 c5 2a e4 1c 1d 47 5b 83 7d 07 57 50 db",
+      "offset": 2080
+    },
+    {
+      "ascii": ".JD.;gC..K...W..",
+      "hex": "9a 4a 44 94 3b 67 43 99 1f 4b fd 0f ee 57 df 9b",
+      "offset": 2096
+    },
+    {
+      "ascii": "b.....Z.%...q...",
+      "hex": "62 ed 08 06 90 ff 5a 81 25 c5 ed 9f 71 93 b5 de",
+      "offset": 2112
+    },
+    {
+      "ascii": "|.B......:...3.-",
+      "hex": "7c c2 42 fb df b3 81 a1 b3 3a b4 bb 00 33 a1 2d",
+      "offset": 2128
+    },
+    {
+      "ascii": "=.....Y*...$.U>.",
+      "hex": "3d 9f 89 fa ab 18 59 2a ce 1b f8 24 ee 55 3e fe",
+      "offset": 2144
+    },
+    {
+      "ascii": ".... ...){N.`...",
+      "hex": "af e3 b2 e4 20 95 c8 cc 29 7b 4e d3 60 c0 be 83",
+      "offset": 2160
+    },
+    {
+      "ascii": "9x.).L....~..Z..",
+      "hex": "39 78 c1 29 af 4c f1 97 0b cb 7e 03 fc 5a ee da",
+      "offset": 2176
+    },
+    {
+      "ascii": "u.w..lZ...2]..x.",
+      "hex": "75 98 77 da ef 6c 5a 07 9d c9 32 5d c1 e5 78 9a",
+      "offset": 2192
+    },
+    {
+      "ascii": ".f....S..N./A.'.",
+      "hex": "e5 66 8e 1a b6 cb 53 ee db 4e 0f 2f 41 9a 27 ee",
+      "offset": 2208
+    },
+    {
+      "ascii": ".+..2.v..HB..-..",
+      "hex": "1b 2b 8a cd 32 1f 76 b0 94 48 42 94 1c 2d d5 df",
+      "offset": 2224
+    },
+    {
+      "ascii": "...~.;.M.b.5..H.",
+      "hex": "1d ff 83 7e f6 3b ee 4d d4 62 c3 35 0c b0 48 04",
+      "offset": 2240
+    },
+    {
+      "ascii": "Hv..E.. ....5...",
+      "hex": "48 76 d8 e5 45 19 94 20 0d b4 0a e8 35 fa 06 d4",
+      "offset": 2256
+    },
+    {
+      "ascii": "Y..z.T+2Wu.j...:",
+      "hex": "59 86 08 7a f1 54 2b 32 57 75 bb 6a 09 c4 11 3a",
+      "offset": 2272
+    },
+    {
+      "ascii": "'.....-...y.....",
+      "hex": "27 06 8b 81 ae 12 2d 18 14 ae 79 92 ab b1 b9 bc",
+      "offset": 2288
+    },
+    {
+      "ascii": "..uy.{9+S....7)7",
+      "hex": "f6 a1 75 79 a9 7b 39 2b 53 12 90 11 8f 37 29 37",
+      "offset": 2304
+    },
+    {
+      "ascii": "....w=.....X....",
+      "hex": "e5 e5 d9 cc 77 3d 9b 97 cd 1f c7 58 c2 8e 05 c0",
+      "offset": 2320
+    },
+    {
+      "ascii": ".KO...T..v..F>..",
+      "hex": "0d 4b 4f 1d dc cf 54 fb f4 76 8e e6 46 3e ee be",
+      "offset": 2336
+    },
+    {
+      "ascii": ".V...(..]o......",
+      "hex": "a0 56 80 9e da 28 f5 17 5d 6f bc e0 be c9 b8 af",
+      "offset": 2352
+    },
+    {
+      "ascii": "V.,...y!..$..m..",
+      "hex": "56 fd 2c df e9 11 79 21 df fd 24 ce ff 6d 99 8b",
+      "offset": 2368
+    },
+    {
+      "ascii": "..:...o.....V...",
+      "hex": "94 a1 3a 11 e3 f2 6f b3 df a7 16 a0 56 eb 11 ab",
+      "offset": 2384
+    },
+    {
+      "ascii": " ..Y]....O...\\..",
+      "hex": "20 05 b9 59 5d 12 17 94 d2 4f ac bc d4 5c dd 98",
+      "offset": 2400
+    },
+    {
+      "ascii": "...Yc...K.dp'K..",
+      "hex": "8a cf 0a 59 63 e7 c1 90 4b b6 64 70 27 4b f2 bc",
+      "offset": 2416
+    },
+    {
+      "ascii": "y.U.../....33...",
+      "hex": "79 05 55 db 9b 9d 2f bf e6 ce cf 33 33 b4 f7 16",
+      "offset": 2432
+    },
+    {
+      "ascii": ".Hh.z....o.@..Z.",
+      "hex": "d7 48 68 0d 7a de c1 12 dc 6f 98 40 7f 07 5a b8",
+      "offset": 2448
+    },
+    {
+      "ascii": "v...-....pQ.5.\\.",
+      "hex": "76 cb b2 97 2d 2e 1c 94 f6 70 51 ef 35 0e 5c 17",
+      "offset": 2464
+    },
+    {
+      "ascii": "..b.lc.y..R..3..",
+      "hex": "cd 9c 62 1f 6c 63 0c 79 d9 a9 52 d7 d1 33 00 04",
+      "offset": 2480
+    },
+    {
+      "ascii": "..H....$nU=.....",
+      "hex": "a8 f8 48 d6 e9 e5 01 24 6e 55 3d d4 c5 b0 1e a9",
+      "offset": 2496
+    },
+    {
+      "ascii": "...F.....,..W.[y",
+      "hex": "1e 99 88 46 e6 b1 fb da 8f 2c c1 8c 57 00 5b 79",
+      "offset": 2512
+    },
+    {
+      "ascii": ".G...\".c;O.T...-",
+      "hex": "ee 47 ea 08 dc 22 9a 63 3b 4f e4 54 e4 1d e0 2d",
+      "offset": 2528
+    },
+    {
+      "ascii": "*$?.`...w~.u....",
+      "hex": "2a 24 3f cf 60 de ea e2 77 7e e8 75 07 90 80 e9",
+      "offset": 2544
+    },
+    {
+      "ascii": "6-f...w|R.nU..,0",
+      "hex": "36 2d 66 8f bf fe 77 7c 52 ea 6e 55 c8 11 2c 30",
+      "offset": 2560
+    },
+    {
+      "ascii": "b....xZ..A.U.EW.",
+      "hex": "62 a1 b8 ae 9c 78 5a f9 af 41 0f 55 92 45 57 de",
+      "offset": 2576
+    },
+    {
+      "ascii": ".....m*....h..3s",
+      "hex": "d9 9a b0 af 00 6d 2a bd 1d a6 e9 68 b0 e3 33 73",
+      "offset": 2592
+    },
+    {
+      "ascii": "...m.... ....M5.",
+      "hex": "db 09 2e 6d f0 ce cf 80 20 b6 bd 8d be 4d 35 f2",
+      "offset": 2608
+    },
+    {
+      "ascii": "^......v&)l.a_..",
+      "hex": "5e a9 fc 92 a5 d7 d9 76 26 29 6c 83 61 5f 16 2e",
+      "offset": 2624
+    },
+    {
+      "ascii": "...g....N.......",
+      "hex": "fc 8a 99 67 0d cf 2e 9c 4e 05 2e a0 d7 16 e7 f0",
+      "offset": 2640
+    },
+    {
+      "ascii": "AZ.N_..q.io..o..",
+      "hex": "41 5a ad 4e 5f b5 ce 71 1f 69 6f 16 a9 6f 93 97",
+      "offset": 2656
+    },
+    {
+      "ascii": "....?{....jd!...",
+      "hex": "d1 d6 9b c1 3f 7b 88 ea eb cb 6a 64 21 9e b8 f7",
+      "offset": 2672
+    },
+    {
+      "ascii": ".P.@m.C O.6x3..z",
+      "hex": "db 50 d5 40 6d af 43 20 4f cb 36 78 33 16 fa 7a",
+      "offset": 2688
+    },
+    {
+      "ascii": "......cqu.{.g..o",
+      "hex": "98 19 1f cf 8a 02 63 71 75 af 7b 04 67 12 cf 6f",
+      "offset": 2704
+    },
+    {
+      "ascii": ".........6.r....",
+      "hex": "fb ea bc d0 8f d1 19 0b 09 36 1d 72 de c2 a4 0e",
+      "offset": 2720
+    },
+    {
+      "ascii": "#fjSD.o....}t..:",
+      "hex": "23 66 6a 53 44 ae 6f f7 1f b6 d2 7d 74 06 05 3a",
+      "offset": 2736
+    },
+    {
+      "ascii": "...(.8 ..d.....n",
+      "hex": "19 ae ac 28 b1 38 20 fa a6 64 b6 b0 81 b3 ff 6e",
+      "offset": 2752
+    },
+    {
+      "ascii": ".#.ZcPVO....o.i.",
+      "hex": "94 23 ff 5a 63 50 56 4f 90 7f bd 04 6f af 69 cb",
+      "offset": 2768
+    },
+    {
+      "ascii": ".w...A...2k...l7",
+      "hex": "18 77 e5 02 9f 41 16 c5 11 32 6b 14 be c8 6c 37",
+      "offset": 2784
+    },
+    {
+      "ascii": "....C..7....u...",
+      "hex": "a2 8f 09 c3 43 aa e3 37 b6 9e 82 83 75 7f b1 9d",
+      "offset": 2800
+    },
+    {
+      "ascii": "...nE<.s........",
+      "hex": "8f bf ca 6e 45 3c d4 73 08 aa d5 b5 cb 85 af b4",
+      "offset": 2816
+    },
+    {
+      "ascii": "Nw.....l..,...U.",
+      "hex": "4e 77 08 e0 a9 a1 9a 6c 0f 2e 2c 8b 16 12 55 f5",
+      "offset": 2832
+    },
+    {
+      "ascii": "..{AXe!w.G...Yn/",
+      "hex": "b0 c0 7b 41 58 65 21 77 02 47 90 13 a5 59 6e 2f",
+      "offset": 2848
+    },
+    {
+      "ascii": ".Z.H}[.8|H.5.P.T",
+      "hex": "b3 5a c5 48 7d 5b f5 38 7c 48 7f 35 1d 50 be 54",
+      "offset": 2864
+    },
+    {
+      "ascii": "aA.h..Qu.L.Vv..h",
+      "hex": "61 41 0f 68 0c f2 51 75 b2 4c b7 56 76 b9 c6 68",
+      "offset": 2880
+    },
+    {
+      "ascii": "C.U..d.6m97Q.y.`",
+      "hex": "43 c2 55 a9 05 64 a3 36 6d 39 37 51 bb 79 e6 60",
+      "offset": 2896
+    },
+    {
+      "ascii": "F.....j}-.....O.",
+      "hex": "46 ae 8c f5 d2 a1 6a 7d 2d 82 8e eb d7 f1 4f 0d",
+      "offset": 2912
+    },
+    {
+      "ascii": "....H\\....&..v'.",
+      "hex": "11 ef ef a5 48 5c 16 fd 07 a6 26 07 af 76 27 08",
+      "offset": 2928
+    },
+    {
+      "ascii": ".......j./.<.8.G",
+      "hex": "af f5 c0 f6 9c 82 00 6a 11 2f f5 3c d3 38 dd 47",
+      "offset": 2944
+    },
+    {
+      "ascii": "5..o`....Rqv....",
+      "hex": "35 cd b2 6f 60 9f d8 dd 87 52 71 76 0d ba c1 d2",
+      "offset": 2960
+    },
+    {
+      "ascii": "eh#$f.h.........",
+      "hex": "65 68 23 24 66 fc 68 09 85 e1 da 14 eb ab c5 bc",
+      "offset": 2976
+    },
+    {
+      "ascii": "k....j.(So..E...",
+      "hex": "6b ac cd c8 fb 6a dd 28 53 6f fb 1a 45 f3 f6 d2",
+      "offset": 2992
+    },
+    {
+      "ascii": ".4...I./.....1..",
+      "hex": "ec 34 be 8c c8 49 85 2f c6 80 ce 01 e5 31 11 93",
+      "offset": 3008
+    },
+    {
+      "ascii": "..C.5c.....S..KL",
+      "hex": "cc df 43 9c 35 63 b3 92 bf 0c a5 53 85 e8 4b 4c",
+      "offset": 3024
+    },
+    {
+      "ascii": "..=...V.v.......",
+      "hex": "d0 9a 3d a9 a9 d3 56 8d 76 8e 1d 88 a7 98 a5 e2",
+      "offset": 3040
+    },
+    {
+      "ascii": "..?.P.....U.2z.t",
+      "hex": "a5 c6 3f 06 50 b8 0e 91 9d ab 55 f7 32 7a e6 74",
+      "offset": 3056
+    },
+    {
+      "ascii": "u.....J>....[w|.",
+      "hex": "75 a8 e6 c8 de 9e 4a 3e 8d 0a da 9d 5b 77 7c b3",
+      "offset": 3072
+    },
+    {
+      "ascii": "....<..^..:t...L",
+      "hex": "ba aa ab f5 3c 83 b8 5e b7 bb 3a 74 bf d3 7f 4c",
+      "offset": 3088
+    },
+    {
+      "ascii": ".......;...3...&",
+      "hex": "09 fb a3 0c a0 e3 a1 3b e0 18 10 33 1f f1 dd 26",
+      "offset": 3104
+    },
+    {
+      "ascii": "c.8..^.S......v.",
+      "hex": "63 0a 38 e0 f9 5e 1e 53 e5 d7 15 ef 07 88 76 88",
+      "offset": 3120
+    },
+    {
+      "ascii": "M/g....3I5G..l.%",
+      "hex": "4d 2f 67 16 b6 8f b5 33 49 35 47 a3 19 6c b8 25",
+      "offset": 3136
+    },
+    {
+      "ascii": ".).F.!.h.u..tq..",
+      "hex": "00 29 f1 46 f9 21 15 68 eb 75 c1 d2 74 71 c2 e3",
+      "offset": 3152
+    },
+    {
+      "ascii": "...k...;..7b.$..",
+      "hex": "dd a9 e3 6b 7f 8d 08 3b c3 ac 37 62 1b 24 e4 83",
+      "offset": 3168
+    },
+    {
+      "ascii": "....,...T8.A..W.",
+      "hex": "1d a0 12 e5 2c 8d ab b1 54 38 81 41 c2 cd 57 1a",
+      "offset": 3184
+    },
+    {
+      "ascii": ".q..D=.t..;4.^.J",
+      "hex": "12 71 05 bf 44 3d d2 74 9b fb 3b 34 f1 5e df 4a",
+      "offset": 3200
+    },
+    {
+      "ascii": "vE..z.o...G.YxU~",
+      "hex": "76 45 fc e9 7a 8f 6f b3 0a 09 47 ee 59 78 55 7e",
+      "offset": 3216
+    },
+    {
+      "ascii": "f.r.w......+R.E.",
+      "hex": "66 90 72 85 77 14 ab b3 09 90 15 2b 52 b7 45 8e",
+      "offset": 3232
+    },
+    {
+      "ascii": "..r@..$.'.].Mxi@",
+      "hex": "ba a8 72 40 98 99 24 84 27 81 5d 19 4d 78 69 40",
+      "offset": 3248
+    },
+    {
+      "ascii": "..n0..O..8]E..^.",
+      "hex": "93 bc 6e 30 03 c6 4f a2 a4 38 5d 45 0a f3 5e 97",
+      "offset": 3264
+    },
+    {
+      "ascii": "Q..[........s.@.",
+      "hex": "51 e2 99 5b 98 b1 a6 93 b6 f7 02 e9 73 b8 40 7f",
+      "offset": 3280
+    },
+    {
+      "ascii": ".I.J.G...Z..Y.oD",
+      "hex": "92 49 d3 4a c7 47 e0 f8 85 5a b0 05 59 93 6f 44",
+      "offset": 3296
+    },
+    {
+      "ascii": ".B...x.....\".<T.",
+      "hex": "a1 42 f3 b4 93 78 bd c0 a4 e5 cb 22 9f 3c 54 ab",
+      "offset": 3312
+    },
+    {
+      "ascii": ".....w6..{)Dk.`T",
+      "hex": "1e a9 e3 08 aa 77 36 b8 88 7b 29 44 6b 96 60 54",
+      "offset": 3328
+    },
+    {
+      "ascii": ".v<!..K.5N..i?.>",
+      "hex": "06 76 3c 21 a8 03 4b e9 35 4e 91 d9 69 3f d9 3e",
+      "offset": 3344
+    },
+    {
+      "ascii": ":..A.F..e8...,.7",
+      "hex": "3a 9c ef 41 1d 46 83 88 65 38 e2 d5 0b 2c 02 37",
+      "offset": 3360
+    },
+    {
+      "ascii": "[.DS>T.8M ..y...",
+      "hex": "5b 9e 44 53 3e 54 8b 38 4d 20 ea 05 79 9f 03 bd",
+      "offset": 3376
+    },
+    {
+      "ascii": ".....9K.%S..9..@",
+      "hex": "bf ca f9 ec fa 39 4b 84 25 53 c6 d3 39 fb cf 40",
+      "offset": 3392
+    },
+    {
+      "ascii": "x......2.t6...H.",
+      "hex": "78 b8 ba 87 e6 ef 7f 32 8e 74 36 db 86 fd 48 01",
+      "offset": 3408
+    },
+    {
+      "ascii": ".?.Y.i.....mr+..",
+      "hex": "b0 3f d1 59 9a 69 aa bd 2e e3 d7 6d 72 2b bf e6",
+      "offset": 3424
+    },
+    {
+      "ascii": "..u1z...%...9\\.m",
+      "hex": "86 9d 75 31 7a c6 09 99 25 d1 83 13 39 5c 1b 6d",
+      "offset": 3440
+    },
+    {
+      "ascii": ".........5;[..P.",
+      "hex": "d2 8c 9c b7 10 a9 d9 01 1a 35 3b 5b e5 10 50 c2",
+      "offset": 3456
+    },
+    {
+      "ascii": ".... G.......IT|",
+      "hex": "0e a8 1b f8 20 47 ec 98 cd ca 83 c5 b6 49 54 7c",
+      "offset": 3472
+    },
+    {
+      "ascii": ".)....j+.a.O.V.`",
+      "hex": "03 29 90 10 e9 7f 6a 2b fd 61 ed 4f c4 56 e4 60",
+      "offset": 3488
+    },
+    {
+      "ascii": "s(!..5...I..._..",
+      "hex": "73 28 21 91 c5 35 9d 7f 14 49 13 cf c8 5f d4 c0",
+      "offset": 3504
+    },
+    {
+      "ascii": ".I......7...Lw:.",
+      "hex": "86 49 f2 91 1a ff 1f f5 37 a2 f8 9d 4c 77 3a cf",
+      "offset": 3520
+    },
+    {
+      "ascii": "M(......G}......",
+      "hex": "4d 28 fa 0f b4 b7 9a 0e 47 7d 09 d7 d5 11 11 f4",
+      "offset": 3536
+    },
+    {
+      "ascii": "....o..<>.Tn't..",
+      "hex": "17 13 1e 9a 6f ae cd 3c 3e 08 54 6e 27 74 f4 07",
+      "offset": 3552
+    },
+    {
+      "ascii": "y.RH_...yN.....g",
+      "hex": "79 f5 52 48 5f 8b a4 1a 79 4e ac b4 e7 db 1a 67",
+      "offset": 3568
+    },
+    {
+      "ascii": "X.z.p. .m@`...t,",
+      "hex": "58 ea 7a bf 70 cf 20 e9 6d 40 60 e5 06 cd 74 2c",
+      "offset": 3584
+    },
+    {
+      "ascii": "u....M.R........",
+      "hex": "75 c8 98 8b 1c 4d 16 52 bb f1 b5 ae b7 cf f4 10",
+      "offset": 3600
+    },
+    {
+      "ascii": "..rE...x...W....",
+      "hex": "16 ef 72 45 10 1b b1 78 8f bd 8f 57 fe f3 1e df",
+      "offset": 3616
+    },
+    {
+      "ascii": "...L.K~J....8f.>",
+      "hex": "aa a2 bb 4c b5 4b 7e 4a 9a ec a1 c3 38 66 94 3e",
+      "offset": 3632
+    },
+    {
+      "ascii": "..Z....n.*..9...",
+      "hex": "a0 cc 5a 84 b8 c8 7f 6e 9f 2a a3 ee 39 05 fb c6",
+      "offset": 3648
+    },
+    {
+      "ascii": "....;...*.JSy=..",
+      "hex": "fd d2 a9 d1 3b 16 94 a7 2a d1 4a 53 79 3d 14 1e",
+      "offset": 3664
+    },
+    {
+      "ascii": ".M.X.z...;i..7b.",
+      "hex": "e3 4d 85 58 c9 7a f7 0f eb 3b 69 f1 83 37 62 1a",
+      "offset": 3680
+    },
+    {
+      "ascii": ".>y.q..fe[8.wm..",
+      "hex": "af 3e 79 08 71 c7 90 66 65 5b 38 be 77 6d ed 9b",
+      "offset": 3696
+    },
+    {
+      "ascii": "m4xO.v.|..&.....",
+      "hex": "6d 34 78 4f e5 76 87 7c 8e 9e 26 ce d4 96 8f 09",
+      "offset": 3712
+    },
+    {
+      "ascii": ".9]....<y.A^.a..",
+      "hex": "d5 39 5d 09 e7 9f d4 3c 79 f6 41 5e d8 61 bf e9",
+      "offset": 3728
+    },
+    {
+      "ascii": ".......+...b....",
+      "hex": "b3 e4 14 97 17 16 a9 2b fe 10 90 62 10 2e ac ad",
+      "offset": 3744
+    },
+    {
+      "ascii": "37.y.TrA...Q...9",
+      "hex": "33 37 e0 79 d8 54 72 41 15 d3 ff 51 e4 a4 ed 39",
+      "offset": 3760
+    },
+    {
+      "ascii": "E...W.8..i.rvY..",
+      "hex": "45 fb f4 a7 57 ed 38 80 dd 69 e5 72 76 59 b1 cb",
+      "offset": 3776
+    },
+    {
+      "ascii": "'.Eb..f....fi...",
+      "hex": "27 c5 45 62 c1 f7 66 cd 1e e2 e7 66 69 86 f6 f1",
+      "offset": 3792
+    },
+    {
+      "ascii": "...`...R.....1sZ",
+      "hex": "ae a3 02 60 91 9c f5 52 af c1 be 02 dc 31 73 5a",
+      "offset": 3808
+    },
+    {
+      "ascii": "zq.... .g...D...",
+      "hex": "7a 71 e8 1d e9 ed 20 ee 67 ba d2 d1 44 90 f6 d0",
+      "offset": 3824
+    },
+    {
+      "ascii": "h..U|....\\yP.B5.",
+      "hex": "68 0a d2 55 7c 8f a8 f9 9e 5c 79 50 2e 42 35 f8",
+      "offset": 3840
+    },
+    {
+      "ascii": "...>......6.G.H.",
+      "hex": "a1 81 b7 3e dc ae 85 07 de 81 36 cd 47 8f 48 ff",
+      "offset": 3856
+    },
+    {
+      "ascii": "..t.....7..3....",
+      "hex": "aa f5 74 82 cf 09 a8 d8 37 8e 07 33 da d9 ae db",
+      "offset": 3872
+    },
+    {
+      "ascii": ".9`F~7_/@.2.hu..",
+      "hex": "0a 39 60 46 7e 37 5f 2f 40 dc 32 8a 68 75 1d c6",
+      "offset": 3888
+    },
+    {
+      "ascii": ".~}....C......4.",
+      "hex": "c0 7e 7d bf a6 1a c1 43 ec 9c 84 d7 c4 d0 34 cb",
+      "offset": 3904
+    },
+    {
+      "ascii": "R..v..1...V....A",
+      "hex": "52 d7 c5 76 1a 8a 31 f6 06 db 56 9a 12 ce 07 41",
+      "offset": 3920
+    },
+    {
+      "ascii": "A...fp)X.....`C.",
+      "hex": "41 10 cb eb 66 70 29 58 05 1f b2 cb a9 60 43 ce",
+      "offset": 3936
+    },
+    {
+      "ascii": ".\"*....J.T-.....",
+      "hex": "e4 22 2a 11 81 a9 a4 4a 84 54 2d c4 dc f2 10 ad",
+      "offset": 3952
+    },
+    {
+      "ascii": "....-<.j...T.t=~",
+      "hex": "d4 ec cd 00 2d 3c 94 6a b3 1c dd 54 1f 74 3d 7e",
+      "offset": 3968
+    },
+    {
+      "ascii": ".nK.....X..fV:.$",
+      "hex": "cc 6e 4b cc fb a7 ee a1 58 b0 7f 66 56 3a 0d 24",
+      "offset": 3984
+    },
+    {
+      "ascii": "...*0...zi8ZL..v",
+      "hex": "ba d9 b6 2a 30 a8 89 12 7a 69 38 5a 4c b1 f7 76",
+      "offset": 4000
+    },
+    {
+      "ascii": "wz.=.).d......0.",
+      "hex": "77 7a a8 3d e7 29 0d 64 aa b7 ad 9b d4 cc 30 9c",
+      "offset": 4016
+    },
+    {
+      "ascii": "......|....T. ..",
+      "hex": "dd 99 e9 ab 16 eb 7c d8 e8 e3 17 54 d3 20 fe c1",
+      "offset": 4032
+    },
+    {
+      "ascii": "...tZ.4../....{.",
+      "hex": "be 8e f8 74 5a bb 34 b8 ea 2f 82 f1 0a a9 7b d1",
+      "offset": 4048
+    },
+    {
+      "ascii": "[..V%.G..k&R...q",
+      "hex": "5b 85 fc 56 25 b2 47 19 cf 6b 26 52 cb ca b7 71",
+      "offset": 4064
+    },
+    {
+      "ascii": "._..l_%.u.+.>/Io",
+      "hex": "f0 5f ff e2 6c 5f 25 15 75 de 2b cd 3e 2f 49 6f",
+      "offset": 4080
+    }
+  ],
+  "new_slot": {
+    "block_committed_in_wal": true,
+    "new_offset": 47181824,
+    "new_offset_mib": 44.996,
+    "new_slot_matches_original": true,
+    "shift_mib": 5
+  },
+  "old_offset": 41938944,
+  "old_offset_mib": 39.996,
+  "old_slot_matches_original": false,
+  "partition_relative_offset": 33550336,
+  "sha256": "5cc260361d5bd7da804d72db2048c23ce4e52c763b99e092700117bbe7de57d4",
+  "source": "original-partition.bin"
+}

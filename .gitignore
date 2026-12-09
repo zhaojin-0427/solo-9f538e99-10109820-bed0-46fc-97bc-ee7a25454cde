@@ -1,0 +1,15 @@
+# 运行期生成的样盘与状态（Docker Compose 挂载 ./data）
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 测试日志与临时文件
+*.log
+docs/evidence/

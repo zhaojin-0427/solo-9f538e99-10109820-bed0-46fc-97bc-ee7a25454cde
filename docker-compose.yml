@@ -1,0 +1,26 @@
+services:
+  partition-move-drill:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: partition-move-drill:latest
+    container_name: partition-move-drill
+    ports:
+      - "5000:5000"
+    environment:
+      # 镜像之外的持久状态全部落在 /data（样盘、原分区副本、WAL、峰值记录）
+      DATA_DIR: /data
+      PORT: "5000"
+      # 容器重启/服务重启后回放 WAL，发现未完成迁移即自动续搬
+      AUTO_RESUME: "true"
+      RESUME_INTERVAL_MS: "0"
+    volumes:
+      # 宿主机 ./data 即“镜像之外的持久盘”，峰值预算 36 MiB 针对此目录
+      - ./data:/data
+    restart: "no"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:5000/api/health', timeout=3).status == 200 else 1)"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s

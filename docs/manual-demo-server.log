@@ -1,0 +1,73 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://172.17.0.3:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [08/Dec/2026 22:00:51] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:51] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:52] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:52] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:53] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:53] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:54] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:54] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:55] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:55] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:55] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:55] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:56] "POST /api/migrate/start HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:56] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:56] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:56] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:56] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:57] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:57] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:57] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:58] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:58] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:58] "GET /api/read?block=8191&shift=4 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:00:58] "POST /api/system/force-kill HTTP/1.1" 200 -
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://172.17.0.3:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [08/Dec/2026 22:01:00] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:01] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:01] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:01] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:02] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:02] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:03] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:03] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:04] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:05] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:05] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:06] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:06] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:07] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:07] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:09] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:09] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:10] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:10] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:11] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:11] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:12] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:12] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:13] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:13] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:14] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:14] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:15] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:16] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:16] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:17] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:01:17] "GET /api/status HTTP/1.1" 200 -

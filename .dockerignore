@@ -1,0 +1,15 @@
+.git
+.gitignore
+README.md
+REPORT.md
+docs/
+scripts/
+data/*
+!data/.gitkeep
+__pycache__/
+*.pyc
+*.tmp
+.venv/
+venv/
+.pytest_cache/
+*.log
